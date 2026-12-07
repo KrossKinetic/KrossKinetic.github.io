@@ -130,9 +130,11 @@
               ownership from start to finish.</p>
             <p class="p_size">At <strong>Bank of Montreal</strong>, as the sole engineer, I built a
               <span class="mono-metric">39-tool</span> Model Context Protocol server that cut a 3–4 hour manual AML
-              investigation workflow to <span class="mono-metric">1–2 minutes</span>. At <strong>Stony Brook's LUNR AI Lab</strong>, I
+              investigation workflow to <span class="mono-metric">1–2 minutes</span>. At <strong>Stony Brook's LUNR Lab</strong>, I
               fine-tuned CodeLlama-7B, improving Coding RAG accuracy by <span class="mono-metric">5.4%</span> and achieving
-              <span class="mono-metric">73.5%</span> faster benchmark runtimes.</p>
+              <span class="mono-metric">73.5%</span> faster benchmark runtimes. Now at the <strong>Reliable Systems Lab</strong>, I
+              built a Transformer controller that matches a centralized MPC expert within <span class="mono-metric">0.9%</span>
+              at <span class="mono-metric">8×</span> faster inference.</p>
             <p class="p_size">What drives me isn't just technical skill—it's a relentless work ethic and genuine
               curiosity. When frustrated with generic phone notifications, I taught myself Kotlin and built
               <strong>NotiSentry</strong>, an AI-powered notification filter. This scrappy, problem-solving approach
@@ -153,14 +155,16 @@
           <div class="card-content"><div class="card-body">
             <h4><b><img src="0f323612ce814629c56059bb73d7a908.png"
                   style="height: 50px; width: 50px; transform: translateY(-3px);" alt="Skills Logo"> | Skills</b></h4>
-            <p class="p_size">• Languages: Python, C, C#, Java, JavaScript, Kotlin (Android Jetpack Compose), OCaml,
+            <p class="p_size">• Languages: Python, C, C++, C#, Java, SQL, JavaScript, Kotlin (Android Jetpack Compose), OCaml,
               MATLAB, MIPS Assembly, HTML/CSS.</p>
-            <p class="p_size">• Agentic AI & ML Systems: Model Context Protocol (MCP), RAG, LLM fine-tuning (LoRA/QLoRA), vLLM,
-              PyTorch, TensorFlow, Transformers, LangChain, HuggingFace, Reinforcement Learning.</p>
+            <p class="p_size">• Machine Learning: PyTorch, TensorFlow, Transformers, LLM fine-tuning (LoRA/QLoRA), model distillation,
+              RAG, CMA-ES, LangChain, HuggingFace, Reinforcement Learning.</p>
+            <p class="p_size">• ML Systems & HPC: vLLM, MLPerf Endpoints, inference benchmarking, Model Context Protocol (MCP),
+              SeaWulf HPC, Slurm, MATLAB.</p>
             <p class="p_size">• Backend, APIs & Protocols: FastAPI, Flask, Node.js, React.js, Bootstrap, REST APIs, WebSockets, SSE,
               SQLAlchemy, Google Cloud, Firebase.</p>
             <p class="p_size">• Data, ML Tooling & Platform Engineering: Pandas, NumPy, OpenCV, PostgreSQL, MongoDB, MySQL,
-              SQLite, DuckDB, Apache Parquet, ETL pipelines, AWS (EC2/S3), Docker, Linux/Unix, HPC Clusters (Slurm).</p>
+              SQLite, DuckDB, Apache Parquet, ETL pipelines, AWS (EC2/S3), Docker, Linux/Unix.</p>
             <p class="p_size">• Developer Tools & Practices: Git, GitHub, CI/CD, Playwright, RBAC/JWT auth, audit logging,
               Atlassian Suite.</p>
           </div></div></div>
@@ -182,8 +186,7 @@
             <p class="p_size">• University: Stony Brook University, New York, USA</p>
             <p class="p_size">• Expected Graduation: May 2027</p>
             <p class="p_size">• GPA: <span class="mono-metric">3.9</span>/4.0</p>
-            <p class="p_size">• Honors: SUNY SOAR Fellow, URECA Fellow, Computer Science Honors, University Scholars,
-              Dean's List (2023 – 2025)</p>
+            <p class="p_size">• Honors: SUNY SOAR Fellow, URECA Fellow, University Scholars, Dean's List (2023 – 2025)</p>
             <p class="p_size">• Awards: Academic Achievement Award, YouAreWelcomeHere Award, Global Excellence Award</p>
             <p class="p_size">• Relevant Coursework: Data Structures, Foundations of Computer Science, Systems Fundamentals I & II,
               Theory of Computation (Honors), Software Development, Research in Computer Science, Applied Calculus II & III,
@@ -245,10 +248,10 @@
             <h5 class="mb-3"><strong>AI & ML Engineering Intern</strong> <span class="text-muted-custom small">| June 2026 – August 2026</span></h5>
             <p class="mb-2 text-muted-custom">Bank of Montreal (BMO) | Berkeley Heights, NJ</p>
             <hr>
-            <p class="mb-2">• As sole engineer, built a <span class="mono-metric">39-tool</span> Python/FastAPI Model Context Protocol (MCP) server for an integrated AML case-investigation pipeline from a blank scaffold in ~6 weeks, implementing HTTP, SSE, and WebSocket transports.</p>
-            <p class="mb-2">• Designed the end-to-end AML pipeline so cron-scheduled backend jobs refresh the cache and agents call MCP tools on demand; reduced a 3–4 hour manual workflow to <span class="mono-metric">1–2 minutes</span> (~99% faster), with management projecting ~$2M in savings over two years.</p>
-            <p class="mb-2">• Engineered a three-pool concurrent job router with bounded queues, HTTP 429 back-pressure, and serialized cache writes; built the cron-scheduled cache-refresh service with atomic Parquet writes and retry/backoff.</p>
-            <p class="mb-0">• Built a C# adapter layer and automated ingestion pipelines to normalize heterogeneous upstream data for an analytics-platform modernization; added black-box regression tests with verified input/output fixtures to validate mappings against the legacy implementation.</p>
+            <p class="mb-2">• As sole engineer, built a <span class="mono-metric">39-tool</span> FastAPI/MCP service for an AML case-investigation platform from a blank scaffold in six weeks, giving AI agents a consistent interface for case preparation and investigation workflows.</p>
+            <p class="mb-2">• Reduced AML case preparation from 3–4 hours to <span class="mono-metric">1–2 minutes</span> by designing a scheduled Parquet cache-refresh and on-demand agent workflow, supporting <span class="mono-metric">$2M</span> in projected savings over two years.</p>
+            <p class="mb-2">• Engineered a three-pool job system that kept daily data refreshes reliable under API rate limits and failures, using bounded queues, atomic writes, and retry/backoff.</p>
+            <p class="mb-0">• Built a C# adapter layer and automated ingestion pipelines for an analytics-platform modernization, with black-box regression tests validating mappings against the legacy implementation.</p>
           </div></div>
         </div>
       </div>
@@ -268,10 +271,10 @@
             <h5 class="mb-3"><strong>Undergraduate Research Assistant</strong> <span class="text-muted-custom small">| January 2026 – Present</span></h5>
             <p class="mb-2 text-muted-custom">Reliable Systems Lab | Stony Brook University, NY</p>
             <hr>
-            <p class="mb-2">Researching multi-agent cyber-physical systems — neural controllers and MPC algorithms for autonomous UAV-swarm coordination — advised by Prof. Scott Stoller and Prof. Scott Smolka.</p>
-            <p class="mb-2">• Engineering a lightweight encoder-only attention architecture for multi-agent systems, leveraging permutation equivariance to process jagged input arrays and eliminate data sorting overhead.</p>
-            <p class="mb-2">• Improving UAV Agent target seeking efficiency by <span class="mono-metric">34.6%</span> by architecting a Curriculum Weight Tuning API using CMA-ES through a grouped parameter strategy.</p>
-            <p class="mb-0">• Enabling <span class="mono-metric">100%</span> collision-free horizontal scaling on the SeaWulf HPC cluster by building a distributed isolation framework using dynamic sandboxing to eliminate MATLAB/MEX race conditions.</p>
+            <p class="mb-2">Researching neural controllers for multi-agent cyber-physical systems, advised by Prof. Scott Stoller and Prof. Scott Smolka.</p>
+            <p class="mb-2">• Designed a geometry-aware set Transformer controller behavior-cloned from a centralized MPC expert, matching it within <span class="mono-metric">0.9%</span> across 800 runs with <span class="mono-metric">8×</span> faster inference and reaching the target in <span class="mono-metric">187/200</span> unseen-map runs.</p>
+            <p class="mb-2">• Improved the existing MLP baseline from <span class="mono-metric">28.4%</span> to <span class="mono-metric">100%</span> of runs reaching the target and cut fatal collisions by <span class="mono-metric">97%</span> by adding geometry features and per-run rotation/reflection augmentation, validated through ablations.</p>
+            <p class="mb-0">• Built a distributed evaluation framework on the SeaWulf HPC cluster with per-job sandboxing that eliminated MATLAB/MEX race conditions, and batched all eight agents into one forward pass to cut simulation time <span class="mono-metric">2.2×</span>.</p>
           </div></div>
         </div>
       </div>
@@ -288,12 +291,12 @@
             <span class="terminal-title">~/work/mailgator</span>
           </div>
           <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Software Developer Intern</strong> <span class="text-muted-custom small">| September 2025 - January 2026</span></h5>
+            <h5 class="mb-3"><strong>Software Developer Intern</strong> <span class="text-muted-custom small">| September 2025 – January 2026</span></h5>
             <p class="mb-2 text-muted-custom">Mailgator | Palo Alto, CA (Hybrid)</p>
             <hr>
-            <p class="mb-2">• Reduced validation latency by <span class="mono-metric">99.9%</span> (60m to &lt;2s) by architecting a scalable CI/CD pipeline on AWS EC2 with automated asynchronous integrity checks for a FastAPI backend.</p>
-            <p class="mb-2">• Optimized system reliability by refactoring LLM-driven parsing logic for deterministic data extraction, ensuring <span class="mono-metric">100%</span> accuracy across complex sender-recipient edge cases.</p>
-            <p class="mb-0">• Developed Generative AI email-analysis systems with a five-person agile team, including prompt-QA and UX-test infrastructure for an ML backend built with FastAPI, Node.js, React, and PostgreSQL.</p>
+            <p class="mb-2">• Reduced validation latency by <span class="mono-metric">99.9%</span> from 60 minutes to under 2 seconds by architecting an AWS EC2 CI/CD pipeline with automated asynchronous integrity checks for a FastAPI backend.</p>
+            <p class="mb-2">• Refactored LLM parsing for deterministic extraction, reaching <span class="mono-metric">100%</span> accuracy on sender-recipient edge cases.</p>
+            <p class="mb-0">• Built generative AI email-analysis features on a five-person agile team, including prompt-QA and UX-test infrastructure for a FastAPI, Node.js, React, and PostgreSQL backend.</p>
           </div></div>
         </div>
       </div>
@@ -311,11 +314,12 @@
           </div>
           <div class="card-content"><div class="card-body">
             <h5 class="mb-3"><strong>Undergraduate Research Assistant</strong> <span class="text-muted-custom small">| February 2025 – March 2026</span></h5>
-            <p class="mb-2 text-muted-custom">LUNR AI Lab | Stony Brook University, NY</p>
+            <p class="mb-2 text-muted-custom">LUNR Lab, Stony Brook University | Advisor: Prof. Niranjan Balasubramanian</p>
             <hr>
-            <p class="mb-2">• Improved Coding RAG accuracy by <span class="mono-metric">5.4%</span> and accelerated code RAG benchmark runtimes by <span class="mono-metric">73.5%</span> by fine-tuning CodeLlama-7B via LoRA and designing a parallelized vLLM routing system.</p>
-            <p class="mb-2">• Reduced LLM inference costs by up to <span class="mono-metric">100%</span> by architecting and integrating an SQLite3 caching layer directly into the model distillation pipeline.</p>
-            <p class="mb-0">• Fine-tuned CodeLlama-7B on a custom dataset of <span class="mono-metric">460K+</span> samples; the resulting Coding RAG work improved MBPP evaluation accuracy by 5.4% and ODEX evaluation accuracy by 1.6%.</p>
+            <p class="mb-2">• Fine-tuned CodeLlama-7B with LoRA on a custom dataset of <span class="mono-metric">460K+</span> samples, improving Coding RAG accuracy by <span class="mono-metric">5.4%</span> on MBPP and <span class="mono-metric">1.6%</span> on ODEX.</p>
+            <p class="mb-2">• Built a parallelized RAG benchmarking system combining vLLM with commercial model APIs, cutting benchmark runtimes by <span class="mono-metric">73.5%</span> versus existing baselines.</p>
+            <p class="mb-2">• Integrated an SQLite caching layer into a custom model-distillation pipeline to avoid redundant inference calls, reducing LLM inference costs by over <span class="mono-metric">85%</span>.</p>
+            <p class="mb-0">• Presented the RAG4Coding poster at the SUNY SOAR Symposium, Stony Brook University (Aug 2025).</p>
           </div></div>
         </div>
       </div>
@@ -354,19 +358,17 @@
             <span class="terminal-title">~/academic/teaching-assistant</span>
           </div>
           <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Teaching Assistant</strong> <span class="text-muted-custom small">| January 2024 - December 2024</span></h5>
-            <p class="mb-2 text-muted-custom">University Scholars Fellowship | Stony Brook University, NY</p>
+            <h5 class="mb-3"><strong>Teaching Assistant, University Scholars Fellow</strong> <span class="text-muted-custom small">| January 2024 – December 2024</span></h5>
+            <p class="mb-2 text-muted-custom">University Scholars Program, Stony Brook University | Stony Brook, NY</p>
             <hr>
-            <p class="mb-2">• Demonstrated leadership & mentorship skills as a leader for incoming University Scholars students at Stony Brook University.</p>
-            <p class="mb-2">• Acquired valuable teaching experience as a Teaching Assistant as part of the SCH 275 pre-fellowship program.</p>
-            <p class="mb-2">• Assisted the University Scholars Director as a Teaching Assistant by bringing my own life experiences and teaching style into the class.</p>
-            <p class="mb-0">• Designed creative presentations, graphics & videos to make weekly student workshops engaging and fun.</p>
+            <p class="mb-2">• Selected as one of a small group of Fellows to mentor incoming University Scholars and serve as a Teaching Assistant for their first-year seminar (SCH 101).</p>
+            <p class="mb-0">• Designed presentations, graphics, and videos for weekly workshops, and class activities from ice breakers to a cross-campus treasure hunt.</p>
           </div></div>
         </div>
       </div>
 
       <!-- iGEM -->
-      <div class="col timeline-item show" data-category="Internship">
+      <div class="col timeline-item show" data-category="Research">
         <div class="card h-100">
           <div class="card-header">
             <div class="mac-buttons">
@@ -377,12 +379,13 @@
             <span class="terminal-title">~/research/igem</span>
           </div>
           <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Software Engineer (Generative AI & Full Stack)</strong> <span class="text-muted-custom small">| February 2024 - October 2024</span></h5>
+            <h5 class="mb-3"><strong>Software Engineer & Wiki Team Leader</strong> <span class="text-muted-custom small">| February 2024 – October 2024</span></h5>
             <p class="mb-2 text-muted-custom">iGEM, Stony Brook University | Stony Brook, NY</p>
             <hr>
-            <p class="mb-2">• Achieved <span class="mono-metric">90%</span> retrieval accuracy on embedded research documents by building a RAG Q&A chatbot with Transformers and LangChain, improving the research-wiki experience.</p>
-            <p class="mb-2">• Led a three-person team to develop a Flask research wiki that attracted <span class="mono-metric">15+</span> stakeholders, helping secure <span class="mono-metric">$50K+</span> in funding and expand outreach.</p>
-            <p class="mb-0">• Awarded a Gold Medal for the team's research efforts at the iGEM Paris 2024 Jamboree.</p>
+            <p class="mb-2">• Used molecular-dynamics simulations to assess AGO2 and miRNA-326 binding for a miRNA-detector bacterial system targeting human non-Hodgkin's B-cell lymphoma.</p>
+            <p class="mb-2">• Built a RAG Q&A chatbot over research documents (Transformers, LangChain) with <span class="mono-metric">90%</span> retrieval accuracy.</p>
+            <p class="mb-2">• Led web development for the 15-member team, involving 8 members and teaching non-programmers to code; the Flask wiki drew <span class="mono-metric">15+</span> stakeholders and helped secure <span class="mono-metric">$50K+</span> in funding.</p>
+            <p class="mb-0">• Team was awarded a Gold Medal at the iGEM Paris 2024 Jamboree.</p>
           </div></div>
         </div>
       </div>
@@ -515,13 +518,46 @@
               <span class="mac-btn"></span>
               <span class="mac-btn"></span>
             </div>
+            <span class="terminal-title">~/projects/hpc/isc-scc</span>
+          </div>
+          <div class="card-content"><div class="card-body">
+            <h5><b>ISC Student Cluster Competition</b></h5>
+            <p class="text-muted-custom small">Stony Brook University | Nov 2026 – Present</p>
+            <p>Optimizing LLM serving throughput within <span class="mono-metric">MLPerf Endpoints</span> latency and accuracy targets by tuning GPU parallelism, batching, and KV cache settings.</p>
+            <p>Supporting the team's other competition applications while learning CUDA, NCCL, and MPI.</p>
+          </div></div></div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+          <div class="card-header">
+            <div class="mac-buttons">
+              <span class="mac-btn"></span>
+              <span class="mac-btn"></span>
+              <span class="mac-btn"></span>
+            </div>
+            <span class="terminal-title">~/projects/nlp/weightspacebench</span>
+          </div>
+          <div class="card-content"><div class="card-body">
+            <h5><b>WeightSpaceBench</b></h5>
+            <p class="text-muted-custom small">Natural Language Processing Course Project | Fall 2026</p>
+            <p>Owned the weight-editing component, using frontier models to edit a small language model's weights directly, without retraining, to raise its scores on deterministic benchmarks.</p>
+          </div></div></div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+          <div class="card-header">
+            <div class="mac-buttons">
+              <span class="mac-btn"></span>
+              <span class="mac-btn"></span>
+              <span class="mac-btn"></span>
+            </div>
             <span class="terminal-title">~/projects/llm/pi-mtplx</span>
           </div>
           <div class="card-content"><div class="card-body">
             <h5><b>pi-mtplx (Local LLM Runtime Integration)</b></h5>
             <p>Published <span class="mono-metric">pi-mtplx</span>, a Pi extension for local MTPLX inference with <span class="mono-metric" data-package-total="pi-mtplx">loading…</span> downloads
-              since Aug 21, 2026, with zero-configuration discovery of locally installed models that derive context-window, vision,
-              reasoning, and token-limit capabilities from each installed artifact.</p>
+              since Aug 21, 2026 (about 2,000 per month), that discovers local MTPLX models and derives context-window, vision,
+              reasoning, and token-limit capabilities from each installed artifact's metadata.</p>
             <p>Engineered a local model-server lifecycle with health checks and ownership-aware cleanup, persistent SSD session cache,
               thermal fan-mode controls, and live tokens-per-second monitoring in Pi's footer.</p>
             <a type="button" href="https://github.com/KrossKinetic/pi-mtplx" target="_blank"
@@ -564,7 +600,8 @@
           </div>
           <div class="card-content"><div class="card-body">
             <h5><b>Automated Systems Fuzzer</b></h5>
-            <p>Engineered a high-performance C fuzzer utilizing Unix signals and syscalls (fork, waitpid) to stress-test executables via mutated input streams, achieving <span class="mono-metric">100%</span> process isolation and automated memory leak detection.</p>
+            <p>Built an automated fuzzer in C that uses Unix signals and syscalls (fork, waitpid) to stress-test executables with mutated input streams, with full process isolation and automated memory-leak detection.</p>
+            <p class="text-muted-custom small">C and Unix Systems | Spring 2026</p>
           </div></div></div>
       </div>
     </div>
@@ -929,8 +966,8 @@
           </div>
           <div class="card-content"><div class="card-body">
             <h5 class="mb-3"><strong>AML Case-Investigation Pipeline</strong></h5>
-            <p class="mb-2">Reduced a 3–4 hour manual AML investigation workflow to <strong><span class="mono-metric">1–2 minutes</span></strong>
-              (~99% faster), with management projecting <strong><span class="mono-metric">~$2M</span></strong> in savings over two years.</p>
+            <p class="mb-2">Reduced AML case preparation from 3–4 hours to <strong><span class="mono-metric">1–2 minutes</span></strong>,
+              supporting <strong><span class="mono-metric">$2M</span></strong> in projected savings over two years.</p>
             <p class="text-muted-custom small">Bank of Montreal</p>
           </div></div></div>
       </div>
@@ -958,11 +995,11 @@
               <span class="mac-btn"></span>
               <span class="mac-btn"></span>
             </div>
-            <span class="terminal-title">~/systems/hpc-scaling</span>
+            <span class="terminal-title">~/research/neural-controller</span>
           </div>
           <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>HPC & Distributed Systems</strong></h5>
-            <p class="mb-2">Enabled <strong><span class="mono-metric">100%</span> collision-free</strong> horizontal scaling on the SeaWulf HPC cluster using dynamic sandboxing and isolation.</p>
+            <h5 class="mb-3"><strong>Learned Multi-Agent Controller</strong></h5>
+            <p class="mb-2">Behavior-cloned set Transformer matched a centralized MPC expert within <strong><span class="mono-metric">0.9%</span></strong> with <strong><span class="mono-metric">8×</span></strong> faster inference, reaching the target in 187/200 unseen-map runs.</p>
             <p class="text-muted-custom small">Reliable Systems Lab</p>
           </div></div></div>
       </div>
