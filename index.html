@@ -1,1220 +1,917 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <title>Anshumaan Singh | Machine Learning Systems</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<head>
-  <title>Anshumaan Singh | Machine Learning Systems</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Anshumaan Singh - Computer Science Honors student at Stony Brook University. I design and train neural networks, build apps around them, and optimize inference on GPUs."
+    />
+    <meta
+      name="keywords"
+      content="Anshumaan Singh, AI Systems, Agentic AI, MCP, LLM, vLLM, RAG, Machine Learning, HPC, Stony Brook University, Python, FastAPI"
+    />
+    <meta name="author" content="Anshumaan Singh" />
 
-  <!-- SEO Meta Tags -->
-  <meta name="description"
-    content="Anshumaan Singh - AI systems engineer and undergraduate researcher at Stony Brook University. Building agentic AI infrastructure, LLM inference pipelines, and reliable concurrent systems.">
-  <meta name="keywords"
-    content="Anshumaan Singh, AI Systems, Agentic AI, MCP, LLM, vLLM, RAG, Machine Learning, HPC, Stony Brook University, Python, FastAPI">
-  <meta name="author" content="Anshumaan Singh">
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Anshumaan Singh | Machine Learning Systems" />
+    <meta
+      property="og:description"
+      content="Computer Science Honors student at Stony Brook University. I design and train neural networks, build apps around them, and optimize inference on GPUs."
+    />
+    <meta property="og:url" content="https://krosskinetic.github.io" />
+    <meta property="og:image" content="https://krosskinetic.github.io/headshot.jpg" />
 
-  <!-- Open Graph / Social Media Meta Tags -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Anshumaan Singh | Machine Learning Systems">
-  <meta property="og:description"
-    content="AI systems engineer and undergraduate researcher at Stony Brook University. Building agentic AI infrastructure, LLM inference pipelines, and reliable concurrent systems.">
-  <meta property="og:url" content="https://krosskinetic.github.io">
-  <meta property="og:image" content="https://krosskinetic.github.io/headshot.jpg">
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anshumaan Singh | Machine Learning Systems" />
+    <meta
+      name="twitter:description"
+      content="Computer Science Honors student at Stony Brook University. I design and train neural networks, build apps around them, and optimize inference on GPUs."
+    />
+    <meta name="twitter:image" content="https://krosskinetic.github.io/headshot.jpg" />
 
-  <!-- Twitter Card Meta Tags -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Anshumaan Singh | Machine Learning Systems">
-  <meta name="twitter:description"
-    content="AI systems engineer and undergraduate researcher at Stony Brook University. Building agentic AI infrastructure, LLM inference pipelines, and reliable concurrent systems.">
-  <meta name="twitter:image" content="https://krosskinetic.github.io/headshot.jpg">
-
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link href="main.css" rel="stylesheet">
-  <link href="timeline.css" rel="stylesheet">
-</head>
-
-<body>
-
-
-  <!-- NAVBAR -->
-  <nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">&lt;Anshumaan Singh/&gt;</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-custom">[ ☰ ]</span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-        <ul class="navbar-nav">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-
-
-  <!--HERO PAGE-->
-  <div class="hero-section d-flex align-items-center justify-content-center text-center">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-8">
-          <div class="hero-content">
-            <img src="headshot.jpg" class="rounded-img mb-4" alt="headshot image"
-              style="width: 180px; height: 180px; object-fit: cover;">
-            <h1 class="display-4 fw-bold mb-2">Anshumaan Singh</h1>
-            <h3 class="grad_p mb-4">Machine Learning Systems</h3>
-            <p class="lead mb-4 text-muted-custom">Interested in the full stack of machine learning — from the
-                <span class="text-highlight">systems and infrastructure</span> that run models at scale, to the
-                <span class="text-highlight">research and training</span> that makes those models better.</p>
-            <p class="mb-5">I want to work at the boundary where algorithms meet hardware constraints, where a smarter
-              scheduler or a better architecture can make the difference. Whether that's optimizing inference pipelines,
-              building distributed training systems, or pushing model quality through better fine-tuning — that's the
-              work I'm drawn to.</p>
-
-            <!-- Primary Action Buttons -->
-            <div class="d-flex justify-content-center gap-3 flex-wrap mb-4">
-              <a href="mailto:anshumaanvsingh@gmail.com" class="btn btn-primary"><img src="gmail.png" class="icon-sm">
-                Email Me</a>
-              <a href="Anshumaan_Singh_Resume.pdf" class="btn btn-primary" target="_blank">Download Resume</a>
-              <a href="https://www.linkedin.com/in/anshumaanvsingh/" target="_blank" class="btn btn-primary"><img
-                  src="LI-In-Bug.png" class="icon-sm"> LinkedIn</a>
-              <a href="https://github.com/KrossKinetic" target="_blank" class="btn btn-primary"><img
-                  src="github-mark.png" class="icon-sm"> GitHub</a>
+    <script>
+      // Set the colors before the first paint, using the visitor's local clock.
+      function themeSchedule(now = new Date()) {
+        const hour = now.getHours();
+        const night = hour < 7 || hour >= 19;
+        const next = new Date(now);
+        if (hour >= 19) next.setDate(next.getDate() + 1);
+        next.setHours(night ? 7 : 19, 0, 0, 0);
+        return { night, next: next.getTime() };
+      }
+      function preferredNight({ night, next }) {
+        try {
+          if (sessionStorage.getItem("themeOverrideUntil") === String(next)) return !night;
+        } catch {
+          // Storage is optional, for example in a private browsing session.
+        }
+        return night;
+      }
+      document.documentElement.classList.toggle("night", preferredNight(themeSchedule()));
+    </script>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body id="top">
+    <div class="sky">
+      <canvas aria-hidden="true" id="ridge"></canvas><canvas aria-hidden="true" id="night-ridge"></canvas>
+      <div class="frame">
+        <header>
+          <a href="#top" class="brand" aria-label="KrossKinetic, back to top"
+            ><svg
+              viewBox="0 0 42 42"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 32 17 9 32 32ZM23 18l6-7 10 21H28M10 21 22 18 14 32 10 21 32 32" />
+              <g fill="var(--paper)">
+                <circle cx="17" cy="9" r="3" />
+                <circle cx="22" cy="18" r="3" />
+                <circle cx="10" cy="21" r="3" />
+                <circle cx="14" cy="32" r="3" />
+                <circle cx="32" cy="32" r="3" />
+              </g></svg
+            >KrossKinetic</a
+          >
+          <nav aria-label="Main">
+            <button type="button" id="menu" aria-controls="sections" aria-expanded="false">Menu</button>
+            <div id="sections">
+              <a href="#achievements">Highlights</a><a href="#work">Experience</a
+              ><a href="#projects">Projects</a><a href="#skills">Skills &amp; education</a
+              ><a href="#about">About</a>
             </div>
-
-            <!-- Secondary Social Links -->
-            <div class="d-flex justify-content-center gap-3 flex-wrap">
-              <a href="https://scholar.google.com/citations?user=YYUAX-EAAAAJ&hl=en" target="_blank"
-                title="Google Scholar" class="social-link"><img src="Google_Scholar_logo.png" class="icon-xs"></a>
-              <a href="https://huggingface.co/KrossKinetic" target="_blank" title="HuggingFace" class="social-link"><img
-                  src="hf-logo.png" class="icon-xs"></a>
-              <a href="https://www.instagram.com/krosskinetic/" target="_blank" title="Instagram"
-                class="social-link"><img src="Instagram_Glyph_Gradient.png" class="icon-xs"></a>
-              <a href="https://devpost.com/KrossKinetic" target="_blank" title="Devpost" class="social-link"><img
-                  src="devpost.svg" class="icon-xs"></a>
+            <a href="Anshumaan_Singh_Resume.pdf">Résumé</a>
+            <button
+              class="theme"
+              aria-label="Night sky"
+              aria-pressed="false"
+              title="Switch between day and night"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path class="moon" d="M21 14A9.4 9.4 0 0 1 10 3 9.3 9.3 0 1 0 21 14Z" />
+                <g class="sun">
+                  <circle cx="12" cy="12" r="5" />
+                  <path d="M12 1v3M12 20v3M1 12h3M20 12h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
+                </g>
+              </svg>
+            </button>
+          </nav>
+        </header>
+        <div class="intro">
+          <div class="profile">
+            <div class="hello">Hi, I’m</div>
+            <h1>Anshumaan Singh</h1>
+            <p class="field"><span>Machine learning &amp;</span> <span>high-performance computing</span></p>
+            <div class="words">
+              <p>
+                I’m a CS Honors student at <a href="#education">Stony Brook University</a>. I design and
+                train neural networks and build apps around them.
+              </p>
+              <p>
+                At the <a href="#lab">Reliable Systems Lab</a>, I trained a Transformer to steer a simulated
+                flock. For the <a href="#isc">ISC Student Cluster Competition</a>, I’m tuning GPU batching
+                to serve more LLM requests per second.
+              </p>
             </div>
+            <div class="links">
+              <a href="mailto:anshumaanvsingh@gmail.com"
+                ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="3" />
+                  <path d="m3 6 9 7 9-7" /></svg
+                >Email</a
+              >
+              <a href="https://github.com/KrossKinetic"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.2 1.2a11 11 0 0 1 6 0C17.1 4.9 18 5.2 18 5.2c.7 1.7.3 2.9.2 3.2a4.6 4.6 0 0 1 1.2 3.1c0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .4.2.7.8.6A11.6 11.6 0 0 0 12 .7"
+                  /></svg
+                >GitHub</a
+              >
+              <a href="https://www.linkedin.com/in/anshumaanvsingh/"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    fill-rule="evenodd"
+                    d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v10h3V9zm1.5-5A1.7 1.7 0 1 0 6.5 7.4 1.7 1.7 0 1 0 6.5 4M10 9v10h3v-5q0-2.5 2-2.5t1.8 2.5v5H20v-6q0-4.3-3.7-4.3Q14 8.7 13 10.4V9z"
+                  /></svg
+                >LinkedIn</a
+              >
+              <a href="https://scholar.google.com/citations?user=YYUAX-EAAAAJ&amp;hl=en"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                >
+                  <path d="m1 9 11-6 11 6-11 6ZM5 12v6Q12 23 19 18V12M23 9v8" /></svg
+                >Scholar</a
+              >
+            </div>
+            <a
+              class="flock"
+              href="#lab"
+              aria-label="Read about my swarm controller. The sketch represents eight simulated agents."
+            >
+              <span>8 agents</span>
+              <svg
+                viewBox="0 0 325 110"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                aria-hidden="true"
+              >
+                <defs>
+                  <path
+                    id="bird"
+                    d="M-10 -4Q-3 -4 0 2Q3 -4 9 -6Q1 -1 0 5Q-2 0 -10 -4Z"
+                    fill="currentColor"
+                    stroke-linejoin="round"
+                  />
+                  <circle id="neuron" r="4.4" />
+                  <g id="layer">
+                    <use href="#neuron" y="13" />
+                    <use href="#neuron" y="25" />
+                    <use href="#neuron" y="37" />
+                    <use href="#neuron" y="49" />
+                    <use href="#neuron" y="61" />
+                    <use href="#neuron" y="73" />
+                    <use href="#neuron" y="85" />
+                    <use href="#neuron" y="97" />
+                  </g>
+                  <g id="wires">
+                    <path
+                      d="M0 13 51 34M0 13 51 55M0 25 51 34M0 25 51 76M0 37 51 34M0 37 51 55M0 37 51 76M0 49 51 55M0 49 51 76M0 61 51 34M0 61 51 55M0 73 51 34M0 73 51 55M0 73 51 76M0 85 51 34M0 85 51 76M0 97 51 76M0 97 51 55"
+                    />
+                  </g>
+                </defs>
+                <path
+                  d="M0 68Q9 76 31 64M21 65 31 64 27 73"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <g class="traces" stroke-dasharray="3 4" stroke-linecap="round" stroke-width="1.3">
+                  <path
+                    d="M40 19 C74 0 104 13 161 13 M97 28 Q120 20 161 25 M69 35 Q120 29 161 37 M135 48 Q145 47 161 49 M49 49 Q120 49 161 61 M99 66 Q125 66 161 73 M68 80 Q106 74 161 85 M29 87 Q95 102 161 97"
+                  />
+                </g>
+                <use href="#bird" transform="translate(29 22) rotate(-12) scale(.82)" />
+                <use href="#bird" transform="translate(84 27) rotate(9)" />
+                <use href="#bird" transform="translate(56 36) rotate(-6) scale(.72)" />
+                <use href="#bird" transform="translate(121 47) rotate(11) scale(1.15)" />
+                <use href="#bird" transform="translate(33 49) rotate(15)" />
+                <use href="#bird" transform="translate(85 65) rotate(4) scale(.9)" />
+                <use href="#bird" transform="translate(53 78) rotate(16)" />
+                <use href="#bird" transform="translate(16 85) rotate(3) scale(.75)" />
+                <g stroke-width="1.1" opacity=".59">
+                  <use href="#wires" x="161" />
+                  <use href="#wires" transform="translate(263 0) scale(-1 1)" />
+                </g>
+                <g class="nodes">
+                  <use href="#layer" x="161" />
+                  <use href="#layer" x="263" />
+                  <g class="core" stroke-width="1.3">
+                    <circle cx="212" cy="34" r="6" />
+                    <circle cx="212" cy="55" r="6" />
+                    <circle cx="212" cy="76" r="6" />
+                  </g>
+                </g>
+              </svg>
+            </a>
           </div>
+          <figure class="portrait">
+            <div class="tape"></div>
+            <img alt="Anshumaan Singh" src="headshot.jpg" />
+            <figcaption>
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              >
+                <path d="M12 22C9 18 4 14 4 9a8 8 0 0 1 16 0q0 5-8 13Z" />
+                <circle cx="12" cy="9" r="2.5" />
+              </svg>
+              Stony Brook, NY
+            </figcaption>
+            <svg
+              class="burst"
+              aria-hidden="true"
+              viewBox="0 0 70 70"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3.7"
+              stroke-linecap="round"
+            >
+              <path d="M10 29Q12 17 16 5M26 40Q40 24 50 20M38 55Q49 51 62 53" />
+            </svg>
+          </figure>
         </div>
       </div>
     </div>
-  </div>
-
-  <!--ABOUT ME PAGE-->
-  <div id="about" style="padding-left: 10%; padding-right: 10%; padding-top: 10%;" class="container-fluid">
-    <h2><b>About Me</b></h2>
-    <hr>
-    <div class="row">
-      <div class="col-lg">
-        <div class="card card-bio">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+    <main>
+      <section id="achievements">
+        <h2>Latest Achievements &amp; Recognition</h2>
+        <div class="highlights">
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 48 48">
+              <path fill="#f5c975" d="m24 4 5 14 15 1-12 9 4 15-12-9-13 9 5-15-12-9 15-1Z" />
+            </svg>
+            <div>
+              <h3><a href="#lab">Learning to coordinate a swarm</a></h3>
+              <p>
+                At the Reliable Systems Lab, my controller came within <strong>0.9%</strong> of the expert
+                with <strong>8× faster inference</strong>. It reached the target in 187 of 200 runs on
+                unfamiliar maps.
+              </p>
             </div>
-            <span class="terminal-title">~/about/personal-intro</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h4><b><img src="emoticon-2120024_960_720.webp"
-                  style="height: 60px; width: 60px; transform: translateY(-3px);" alt="PI Logo"> | Personal
-                Introduction</b></h4>
-            <p class="p_size">I'm a Computer Science Honors student at Stony Brook University with a deep passion for
-              <span class="grad_p">Artificial Intelligence</span> and <span class="grad_p">Machine Learning</span>.
-            </p>
-            <p class="p_size">My journey over the last three years has been a rapid cycle of <strong>learning, building,
-                and adapting</strong>. I thrive in environments where I can dive headfirst into challenges and take
-              ownership from start to finish.</p>
-            <p class="p_size">At <strong>Bank of Montreal</strong>, as the sole engineer, I built a
-              <span class="mono-metric">39-tool</span> Model Context Protocol server that cut a 3–4 hour manual AML
-              investigation workflow to <span class="mono-metric">1–2 minutes</span>. At <strong>Stony Brook's LUNR Lab</strong>, I
-              fine-tuned CodeLlama-7B, improving Coding RAG accuracy by <span class="mono-metric">5.4%</span> and achieving
-              <span class="mono-metric">73.5%</span> faster benchmark runtimes. Now at the <strong>Reliable Systems Lab</strong>, I
-              built a Transformer controller that matches a centralized MPC expert within <span class="mono-metric">0.9%</span>
-              at <span class="mono-metric">8×</span> faster inference.</p>
-            <p class="p_size">What drives me isn't just technical skill—it's a relentless work ethic and genuine
-              curiosity. When frustrated with generic phone notifications, I taught myself Kotlin and built
-              <strong>NotiSentry</strong>, an AI-powered notification filter. This scrappy, problem-solving approach
-              defines how I tackle challenges.
-            </p>
-            <p class="p_size">I'm looking for opportunities where I can contribute to a larger vision, learn from
-              talented teams, and apply my "builder, owner, partner" mindset to real-world problems. Let's connect!</p>
-          </div></div></div>
-        <div class="card card-bio">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+          </article>
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 48 48">
+              <rect x="5" y="9" width="38" height="30" rx="5" fill="#abcfdf" />
+              <path d="M5 17h38m-31-4h1m4 0h1m-5 10 5 5-5 5m11 0h10" />
+            </svg>
+            <div>
+              <h3><a href="#mtplx">Launching pi-mtplx</a></h3>
+              <p>
+                I released a Pi extension that finds and runs local language models without manual setup.
+                <span id="launch-count">I published it on npm on August 21, 2026.</span>
+              </p>
             </div>
-            <span class="terminal-title">~/about/skills</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h4><b><img src="0f323612ce814629c56059bb73d7a908.png"
-                  style="height: 50px; width: 50px; transform: translateY(-3px);" alt="Skills Logo"> | Skills</b></h4>
-            <p class="p_size">• Languages: Python, C, C++, C#, Java, SQL, JavaScript, Kotlin (Android Jetpack Compose), OCaml,
-              MATLAB, MIPS Assembly, HTML/CSS.</p>
-            <p class="p_size">• Machine Learning: PyTorch, TensorFlow, Transformers, LLM fine-tuning (LoRA/QLoRA), model distillation,
-              RAG, CMA-ES, LangChain, HuggingFace, Reinforcement Learning.</p>
-            <p class="p_size">• ML Systems & HPC: vLLM, MLPerf Endpoints, inference benchmarking, Model Context Protocol (MCP),
-              SeaWulf HPC, Slurm, MATLAB.</p>
-            <p class="p_size">• Backend, APIs & Protocols: FastAPI, Flask, Node.js, React.js, Bootstrap, REST APIs, WebSockets, SSE,
-              SQLAlchemy, Google Cloud, Firebase.</p>
-            <p class="p_size">• Data, ML Tooling & Platform Engineering: Pandas, NumPy, OpenCV, PostgreSQL, MongoDB, MySQL,
-              SQLite, DuckDB, Apache Parquet, ETL pipelines, AWS (EC2/S3), Docker, Linux/Unix.</p>
-            <p class="p_size">• Developer Tools & Practices: Git, GitHub, CI/CD, Playwright, RBAC/JWT auth, audit logging,
-              Atlassian Suite.</p>
-          </div></div></div>
-      </div>
-      <div class="col-lg">
-        <div class="card card-bio">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+          </article>
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 48 48">
+              <circle cx="24" cy="27" r="17" fill="#f7b698" />
+              <path d="M24 10V5m-5 0h10m7 10 4-4M24 16v11l8 3" />
+            </svg>
+            <div>
+              <h3><a href="#bmo">Faster case preparation at BMO</a></h3>
+              <p>
+                I cut preparation time for anti-money laundering investigations from 3–4 hours to
+                <strong>1–2 minutes</strong>. Management projected $2 million in savings over two years.
+              </p>
             </div>
-            <span class="terminal-title">~/about/education</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h4><b><img src="SBU vert_2clr_rgb_300ppi.png"
-                  style="height: 60px; width: 72px; transform: translateY(-3px);" alt="SBU Logo"> | Education</b></h4>
-            <p class="p_size">• Degree: B.S. in Computer Science <span class="grad_p">Honors</span></p>
-            <p class="p_size">• University: Stony Brook University, New York, USA</p>
-            <p class="p_size">• Expected Graduation: May 2027</p>
-            <p class="p_size">• GPA: <span class="mono-metric">3.9</span>/4.0</p>
-            <p class="p_size">• Honors: SUNY SOAR Fellow, URECA Fellow, University Scholars, Dean's List (2023 – 2025)</p>
-            <p class="p_size">• Awards: Academic Achievement Award, YouAreWelcomeHere Award, Global Excellence Award</p>
-            <p class="p_size">• Relevant Coursework: Data Structures, Foundations of Computer Science, Systems Fundamentals I & II,
-              Theory of Computation (Honors), Software Development, Research in Computer Science, Applied Calculus II & III,
-              Applied Linear Algebra, Survey of Probability and Statistics</p>
-          </div></div></div>
-        <div class="card card-bio">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+          </article>
+          <article>
+            <svg aria-hidden="true" viewBox="0 0 48 48">
+              <path d="M27 3 8 28h14l-3 17 21-27H26Z" fill="#abdbc2" />
+            </svg>
+            <div>
+              <h3><a href="#mailgator">Quicker feedback at Mailgator</a></h3>
+              <p>
+                I moved validation checks into an asynchronous pipeline on AWS. Checks that took an hour
+                finished in <strong>under two seconds</strong>, a 99.9% drop in latency.
+              </p>
             </div>
-            <span class="terminal-title">~/about/hobbies</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h4><b><img src="artist-palette-removebg-preview.png"
-                  style="height:55px; width:55px; transform: translateY(-3px);" alt="Hobbies Logo"> | Hobbies</b></h4>
-            <p class="p_size">• Photography: I love taking photographs of landscape, nature and the nightsky. Check out
-              some of the pictures I have taken on my Instagram!</p>
-            <p class="p_size">• Sailing: I recently started sailing with the Stony Brook University's Sailing Club and I
-              am a huge fan now. I absolutely love sailing!</p>
-            <p class="p_size">• Sketching: I recently bought a new iPad Air and I have been learning how to sketch on
-              it. So far... I'd say for someone who has never touched a sketch pen before, I am doing pretty decent.</p>
-            <p class="p_size">• Video Games: When I am not taking photographs and editing them, not sailing or sketching
-              then I am probably playing video games. It is one of my favourite indoor passtimes.</p>
-          </div></div></div>
-      </div>
-    </div>
-  </div>
-
-  <!--WORK EXP PAGE-->
-  <div id="experience" style="padding-left: 10%; padding-right: 10%; padding-top: 10%;"
-    class="container-fluid container-timeline">
-    <h2><b>Work Experience</b></h2>
-    <hr>
-    
-    <div class="filters mb-4">
-      <button type="button" class="btn btn-terminal-filter" onclick="filterSelection('Internship', this)">Show SWE Internships</button>
-      <button type="button" class="btn btn-terminal-filter" onclick="filterSelection('Research', this)">Show Research</button>
-      <button type="button" class="btn btn-terminal-filter" onclick="filterSelection('Job', this)">Show Jobs</button>
-      <button type="button" class="btn btn-terminal-filter" onclick="filterSelection('Leadership', this)">Show Leadership / Community Service</button>
-      <button type="button" class="btn btn-terminal-filter active" onclick="filterSelection('all', this)">Show All</button>
-    </div>
-    
-    <div class="row row-cols-1 g-4 sessions">
-      
-      <!-- ISC Student Cluster Competition -->
-      <div class="col timeline-item show" data-category="Research">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/research/isc-student-cluster-competition</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Team Member, ISC Student Cluster Competition</strong> <span class="text-muted-custom small">| November 2026 – Present</span></h5>
-            <p class="mb-2 text-muted-custom">Stony Brook University | Stony Brook, NY</p>
-            <hr>
-            <p class="mb-2">• Optimizing LLM serving throughput within <span class="mono-metric">MLPerf Endpoints</span> latency and accuracy targets by tuning GPU parallelism, batching, and KV cache settings.</p>
-            <p class="mb-0">• Supporting the team's other competition applications while learning CUDA, NCCL, and MPI.</p>
-          </div></div>
+          </article>
         </div>
-      </div>
-
-      <!-- BMO Intern -->
-      <div class="col timeline-item show" data-category="Internship">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/work/bmo</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>AI & ML Engineering Intern</strong> <span class="text-muted-custom small">| June 2026 – August 2026</span></h5>
-            <p class="mb-2 text-muted-custom">Bank of Montreal (BMO) | Berkeley Heights, NJ</p>
-            <hr>
-            <p class="mb-2">• As sole engineer, built a <span class="mono-metric">39-tool</span> FastAPI/MCP service for an AML case-investigation platform from a blank scaffold in six weeks, giving AI agents a consistent interface for case preparation and investigation workflows.</p>
-            <p class="mb-2">• Reduced AML case preparation from 3–4 hours to <span class="mono-metric">1–2 minutes</span> by designing a scheduled Parquet cache-refresh and on-demand agent workflow, supporting <span class="mono-metric">$2M</span> in projected savings over two years.</p>
-            <p class="mb-2">• Engineered a three-pool job system that kept daily data refreshes reliable under API rate limits and failures, using bounded queues, atomic writes, and retry/backoff.</p>
-            <p class="mb-0">• Built a C# adapter layer and automated ingestion pipelines for an analytics-platform modernization, with black-box regression tests validating mappings against the legacy implementation.</p>
-          </div></div>
+      </section>
+      <section id="work">
+        <span id="experience"></span>
+        <h2>Where I’ve worked</h2>
+        <div class="filters" role="group" aria-label="Filter experience by type">
+          <button type="button" data-filter="all" aria-pressed="true">All</button
+          ><button type="button" data-filter="Research" aria-pressed="false">Research</button
+          ><button type="button" data-filter="Internship" aria-pressed="false">SWE internships</button
+          ><button type="button" data-filter="Job" aria-pressed="false">Jobs</button
+          ><button type="button" data-filter="Leadership" aria-pressed="false">
+            Leadership &amp; community service
+          </button>
         </div>
-      </div>
-
-      <!-- Reliable Systems Lab -->
-      <div class="col timeline-item show" data-category="Research">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+        <div id="roles">
+          <article class="entry" id="isc" data-type="Research">
+            <div class="place">
+              ISC Student Cluster Competition<small>Team Member</small><small>November 2026 – Present</small
+              ><small>Stony Brook University</small>
             </div>
-            <span class="terminal-title">~/research/reliable-systems-lab</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Undergraduate Research Assistant</strong> <span class="text-muted-custom small">| January 2026 – Present</span></h5>
-            <p class="mb-2 text-muted-custom">Reliable Systems Lab | Stony Brook University, NY</p>
-            <hr>
-            <p class="mb-2">Researching neural controllers for multi-agent cyber-physical systems, advised by Prof. Scott Stoller and Prof. Scott Smolka.</p>
-            <p class="mb-2">• Designed a geometry-aware set Transformer controller behavior-cloned from a centralized MPC expert, matching it within <span class="mono-metric">0.9%</span> across 800 runs with <span class="mono-metric">8×</span> faster inference and reaching the target in <span class="mono-metric">187/200</span> unseen-map runs.</p>
-            <p class="mb-2">• Improved the existing MLP baseline from <span class="mono-metric">28.4%</span> to <span class="mono-metric">100%</span> of runs reaching the target and cut fatal collisions by <span class="mono-metric">97%</span> by adding geometry features and per-run rotation/reflection augmentation, validated through ablations.</p>
-            <p class="mb-2">• Improved UAV agent target-seeking efficiency by <span class="mono-metric">34.6%</span> by architecting a Curriculum Weight Tuning API using CMA-ES through a grouped parameter strategy.</p>
-            <p class="mb-0">• Built a distributed evaluation framework on the SeaWulf HPC cluster with per-job sandboxing that eliminated MATLAB/MEX race conditions, and batched all eight agents into one forward pass to cut simulation time <span class="mono-metric">2.2×</span>.</p>
-          </div></div>
-        </div>
-      </div>
-
-      <!-- Mailgator -->
-      <div class="col timeline-item show" data-category="Internship">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+            <div>
+              <h3>Serving more requests within a latency budget</h3>
+              <ul>
+                <li>
+                  Optimizing LLM serving throughput within MLPerf Endpoints latency and accuracy targets by
+                  tuning GPU parallelism, batching, and KV cache settings.
+                </li>
+                <li>
+                  Supporting the team's other competition applications while learning CUDA, NCCL, and MPI.
+                </li>
+              </ul>
             </div>
-            <span class="terminal-title">~/work/mailgator</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Software Developer Intern</strong> <span class="text-muted-custom small">| September 2025 – January 2026</span></h5>
-            <p class="mb-2 text-muted-custom">Mailgator | Palo Alto, CA (Hybrid)</p>
-            <hr>
-            <p class="mb-2">• Reduced validation latency by <span class="mono-metric">99.9%</span> from 60 minutes to under 2 seconds by architecting an AWS EC2 CI/CD pipeline with automated asynchronous integrity checks for a FastAPI backend.</p>
-            <p class="mb-2">• Refactored LLM parsing for deterministic extraction, reaching <span class="mono-metric">100%</span> accuracy on sender-recipient edge cases.</p>
-            <p class="mb-0">• Built generative AI email-analysis features on a five-person agile team, including prompt-QA and UX-test infrastructure for a FastAPI, Node.js, React, and PostgreSQL backend.</p>
-          </div></div>
-        </div>
-      </div>
-
-      <!-- LUNR Lab -->
-      <div class="col timeline-item show" data-category="Research">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+          </article>
+          <article class="entry" id="lab" data-type="Research">
+            <div class="place">
+              Reliable Systems Lab<small>Undergraduate Research Assistant</small
+              ><small>January 2026 – Present</small><small>Stony Brook University</small
+              ><small>Advisors Scott Stoller and Scott Smolka</small>
             </div>
-            <span class="terminal-title">~/research/lunr-ai-lab</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Undergraduate Research Assistant</strong> <span class="text-muted-custom small">| February 2025 – March 2026</span></h5>
-            <p class="mb-2 text-muted-custom">LUNR Lab, Stony Brook University | Advisor: Prof. Niranjan Balasubramanian</p>
-            <hr>
-            <p class="mb-2">• Fine-tuned CodeLlama-7B with LoRA on a custom dataset of <span class="mono-metric">460K+</span> samples, improving Coding RAG accuracy by <span class="mono-metric">5.4%</span> on MBPP and <span class="mono-metric">1.6%</span> on ODEX.</p>
-            <p class="mb-2">• Built a parallelized RAG benchmarking system combining vLLM with commercial model APIs, cutting benchmark runtimes by <span class="mono-metric">73.5%</span> versus existing baselines.</p>
-            <p class="mb-2">• Integrated an SQLite caching layer into a custom model-distillation pipeline to avoid redundant inference calls, reducing LLM inference costs by over <span class="mono-metric">85%</span>.</p>
-            <p class="mb-0">• Presented the RAG4Coding poster at the SUNY SOAR Symposium, Stony Brook University (Aug 2025).</p>
-          </div></div>
-        </div>
-      </div>
-
-      <!-- Humanity Unleashed -->
-      <div class="col timeline-item show" data-category="Research">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+            <div>
+              <h3>Teaching eight agents to move together</h3>
+              <ul>
+                <li>
+                  Designed a geometry-aware set Transformer controller behavior-cloned from a centralized
+                  MPC expert, matching it within 0.9% across 800 runs with 8× faster inference and reaching
+                  the target in 187/200 unseen-map runs.
+                </li>
+                <li>
+                  Improved the existing MLP baseline from 28.4% to 100% of runs reaching the target and cut
+                  fatal collisions by 97% by adding geometry features and per-run rotation/reflection
+                  augmentation, validated through ablations.
+                </li>
+                <li>
+                  Improved UAV agent target-seeking efficiency by 34.6% by architecting a Curriculum Weight
+                  Tuning API using CMA-ES through a grouped parameter strategy.
+                </li>
+                <li>
+                  Built a distributed evaluation framework on the SeaWulf HPC cluster with per-job
+                  sandboxing that eliminated MATLAB/MEX race conditions, and batched all eight agents into
+                  one forward pass to cut simulation time 2.2×.
+                </li>
+              </ul>
             </div>
-            <span class="terminal-title">~/volunteer/humanity-unleashed</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Volunteer AI Researcher & Data Engineer</strong> <span class="text-muted-custom small">| November 2024 - February 2025</span></h5>
-            <p class="mb-2 text-muted-custom">Humanity Unleashed (humun.org) | Remote</p>
-            <hr>
-            <p class="mb-2">Volunteered at Humanity Unleashed, a self-funded volunteer-only research organization and contributed in the following ways:</p>
-            <p class="mb-2">• Built pipelines processing 700k rows of economic data, publishing 5 datasets to HuggingFace with 1,400+ downloads.</p>
-            <p class="mb-0">• Collaborated with 2 other peers to develop a policy generation and summarization pipeline utilizing LangChain to translate complex economic data into nuanced policy explanations.</p>
-          </div></div>
-        </div>
-      </div>
-
-      <!-- Teaching Assistant -->
-      <div class="col timeline-item show" data-category="Leadership">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+          </article>
+          <article class="entry" id="lunr" data-type="Research">
+            <div class="place">
+              LUNR Lab<small>Undergraduate Research Assistant</small
+              ><small>February 2025 – March 2026</small><small>Stony Brook University</small
+              ><small>Advisor Niranjan Balasubramanian</small>
             </div>
-            <span class="terminal-title">~/academic/teaching-assistant</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Teaching Assistant, University Scholars Fellow</strong> <span class="text-muted-custom small">| January 2024 – December 2024</span></h5>
-            <p class="mb-2 text-muted-custom">University Scholars Program, Stony Brook University | Stony Brook, NY</p>
-            <hr>
-            <p class="mb-2">• Selected as one of a small group of Fellows to mentor incoming University Scholars and serve as a Teaching Assistant for their first-year seminar (SCH 101), after completing the SCH 275 pre-fellowship course.</p>
-            <p class="mb-0">• Designed presentations, graphics, and videos for weekly workshops, and class activities from ice breakers to a cross-campus treasure hunt.</p>
-          </div></div>
-        </div>
-      </div>
-
-      <!-- iGEM -->
-      <div class="col timeline-item show" data-category="Research">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+            <div>
+              <h3>Training a model to write better code</h3>
+              <ul>
+                <li>
+                  Fine-tuned CodeLlama-7B with LoRA on a custom dataset of 460K+ samples, improving Coding
+                  RAG accuracy by 5.4% on MBPP and 1.6% on ODEX.
+                </li>
+                <li>
+                  Built a parallelized RAG benchmarking system combining vLLM with commercial model APIs,
+                  cutting benchmark runtimes by 73.5% versus existing baselines.
+                </li>
+                <li>
+                  Integrated an SQLite caching layer into a custom model-distillation pipeline to avoid
+                  redundant inference calls, reducing LLM inference costs by over 85%.
+                </li>
+                <li>
+                  Presented the RAG4Coding poster at the SUNY SOAR Symposium, Stony Brook University (Aug
+                  2025).
+                </li>
+              </ul>
             </div>
-            <span class="terminal-title">~/research/igem</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Software Engineer & Wiki Team Leader</strong> <span class="text-muted-custom small">| February 2024 – October 2024</span></h5>
-            <p class="mb-2 text-muted-custom">iGEM, Stony Brook University | Stony Brook, NY</p>
-            <hr>
-            <p class="mb-2">• Used molecular-dynamics simulations to assess AGO2 and miRNA-326 binding for a miRNA-detector bacterial system targeting human non-Hodgkin's B-cell lymphoma.</p>
-            <p class="mb-2">• Built a RAG Q&A chatbot over research documents (Transformers, LangChain) with <span class="mono-metric">90%</span> retrieval accuracy.</p>
-            <p class="mb-2">• Led web development for the 15-member team, involving 8 members and teaching non-programmers to code; the Flask wiki drew <span class="mono-metric">15+</span> stakeholders and helped secure <span class="mono-metric">$50K+</span> in funding.</p>
-            <p class="mb-0">• Team was awarded a Gold Medal at the iGEM Paris 2024 Jamboree.</p>
-          </div></div>
-        </div>
-      </div>
-
-      <!-- IT Assistant Intern -->
-      <div class="col timeline-item show" data-category="Job">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+          </article>
+          <article class="entry" id="humanity" data-type="Research">
+            <div class="place">
+              Humanity Unleashed<small>Volunteer AI Researcher &amp; Data Engineer</small
+              ><small>November 2024 – February 2025</small><small>Remote</small>
             </div>
-            <span class="terminal-title">~/work/it-assistant</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>IT Assistant Intern</strong> <span class="text-muted-custom small">| January 2024 - July 2024</span></h5>
-            <p class="mb-2 text-muted-custom">Faculty Student Association at Stony Brook University | Stony Brook University, NY</p>
-            <hr>
-            <p class="mb-2">• Developed and maintained databases using MySQL and Google Sheets, automated processes by building Google AppScript algorithms like Binary Sort and Search, improving automation and work efficiency.</p>
-            <p class="mb-2">• Inventoried, performed maintenance and resolved issues in over 400 systems across the university campus.</p>
-            <p class="mb-0">• Installed and configured computer hardware & software, including Windows and Linux operating systems, in 40+ systems.</p>
-          </div></div>
-        </div>
-      </div>
-
-      <!-- Omniscience Corporation -->
-      <div class="col timeline-item show" data-category="Internship">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
+            <div>
+              <h3>Making economic data easier to explore</h3>
+              <ul>
+                <li>
+                  Built pipelines processing 700k rows of economic data, publishing 5 datasets to
+                  HuggingFace with 1,400+ downloads.
+                </li>
+                <li>
+                  Collaborated with 2 other peers to develop a policy generation and summarization pipeline
+                  utilizing LangChain to translate complex economic data into nuanced policy explanations.
+                </li>
+              </ul>
             </div>
-            <span class="terminal-title">~/work/omniscience</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Full Stack Web Developer Intern</strong> <span class="text-muted-custom small">| April 2023 - June 2023</span></h5>
-            <p class="mb-2 text-muted-custom">Omniscience Corporation, Palo Alto, CA | Remote</p>
-            <hr>
-            <p class="mb-2">• Created a life insurance flask WebApp with 3000+ lines of code using HTML, CSS, JavaScript, Jinja, MySQL and Bootstrap Library.</p>
-            <p class="mb-2">• Containerized the application using Docker and deployed it on Amazon Web Services to ensure a reliable & scalable environment.</p>
-            <p class="mb-0">• Improved accessibility using Bootstrap HTML Framework, prioritizing user experience and effective communication.</p>
-          </div></div>
+          </article>
+          <article class="entry" id="igem" data-type="Research">
+            <div class="place">
+              Stony Brook iGEM<small>Software Engineer &amp; Wiki Team Leader</small
+              ><small>February 2024 – October 2024</small><small>Stony Brook University</small>
+            </div>
+            <div>
+              <h3>Making our research searchable</h3>
+              <ul>
+                <li>
+                  Used molecular-dynamics simulations to assess AGO2 and miRNA-326 binding for a
+                  miRNA-detector bacterial system targeting human non-Hodgkin's B-cell lymphoma.
+                </li>
+                <li>
+                  Built a RAG Q&amp;A chatbot over research documents (Transformers, LangChain) with 90%
+                  retrieval accuracy.
+                </li>
+                <li>
+                  Led web development for the 15-member team, involving 8 members and teaching
+                  non-programmers to code; the Flask wiki drew 15+ stakeholders and helped secure $50K+ in
+                  funding.
+                </li>
+                <li>Team was awarded a Gold Medal at the iGEM Paris 2024 Jamboree.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry" id="bmo" data-type="Internship">
+            <div class="place">
+              Bank of Montreal<small>AI &amp; ML Engineering Intern</small
+              ><small>June 2026 – August 2026</small><small>Berkeley Heights, NJ</small>
+            </div>
+            <div>
+              <h3>From hours of case preparation to minutes</h3>
+              <ul>
+                <li>
+                  As sole engineer, built a 39-tool FastAPI/MCP service for an AML case-investigation
+                  platform from a blank scaffold in six weeks, giving AI agents a consistent interface for
+                  case preparation and investigation workflows.
+                </li>
+                <li>
+                  Reduced AML case preparation from 3–4 hours to 1–2 minutes by designing a scheduled
+                  Parquet cache-refresh and on-demand agent workflow, supporting $2M in projected savings
+                  over two years.
+                </li>
+                <li>
+                  Engineered a three-pool job system that kept daily data refreshes reliable under API rate
+                  limits and failures, using bounded queues, atomic writes, and retry/backoff.
+                </li>
+                <li>
+                  Built a C# adapter layer and automated ingestion pipelines for an analytics-platform
+                  modernization, with black-box regression tests validating mappings against the legacy
+                  implementation.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry" id="mailgator" data-type="Internship">
+            <div class="place">
+              Mailgator<small>Software Developer Intern</small><small>September 2025 – January 2026</small
+              ><small>Palo Alto, CA · Hybrid</small>
+            </div>
+            <div>
+              <h3>From an hour of checks to under two seconds</h3>
+              <ul>
+                <li>
+                  Reduced validation latency by 99.9% from 60 minutes to under 2 seconds by architecting an
+                  AWS EC2 CI/CD pipeline with automated asynchronous integrity checks for a FastAPI backend.
+                </li>
+                <li>
+                  Refactored LLM parsing for deterministic extraction, reaching 100% accuracy on
+                  sender-recipient edge cases.
+                </li>
+                <li>
+                  Built generative AI email-analysis features on a five-person agile team, including
+                  prompt-QA and UX-test infrastructure for a FastAPI, Node.js, React, and PostgreSQL
+                  backend.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry" id="omniscience" data-type="Internship">
+            <div class="place">
+              Omniscience<small>Full Stack Web Developer Intern</small><small>April 2023 – June 2023</small
+              ><small>Palo Alto, CA · Remote</small>
+            </div>
+            <div>
+              <h3>Building and shipping a life insurance app</h3>
+              <ul>
+                <li>
+                  Created a life insurance flask WebApp with 3000+ lines of code using HTML, CSS,
+                  JavaScript, Jinja, MySQL and Bootstrap Library.
+                </li>
+                <li>
+                  Containerized the application using Docker and deployed it on Amazon Web Services to
+                  ensure a reliable &amp; scalable environment.
+                </li>
+                <li>
+                  Improved accessibility using Bootstrap HTML Framework, prioritizing user experience and
+                  effective communication.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry" id="fsa" data-type="Job">
+            <div class="place">
+              Faculty Student Association<small>IT Assistant Intern</small
+              ><small>January 2024 – July 2024</small><small>Stony Brook University</small>
+            </div>
+            <div>
+              <h3>Keeping 400 campus computers running</h3>
+              <ul>
+                <li>
+                  Developed and maintained databases using MySQL and Google Sheets, automated processes by
+                  building Google AppScript algorithms like Binary Sort and Search, improving automation and
+                  work efficiency.
+                </li>
+                <li>
+                  Inventoried, performed maintenance and resolved issues in over 400 systems across the
+                  university campus.
+                </li>
+                <li>
+                  Installed and configured computer hardware &amp; software, including Windows and Linux
+                  operating systems, in 40+ systems.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry" id="scholars" data-type="Leadership">
+            <div class="place">
+              University Scholars<small>Teaching Assistant, University Scholars Fellow</small
+              ><small>January 2024 – December 2024</small><small>Stony Brook University</small>
+            </div>
+            <div>
+              <h3>Helping first-year students find their way</h3>
+              <ul>
+                <li>
+                  Selected as one of a small group of Fellows to mentor incoming University Scholars and
+                  serve as a Teaching Assistant for their first-year seminar (SCH 101), after completing the
+                  SCH 275 pre-fellowship course.
+                </li>
+                <li>
+                  Designed presentations, graphics, and videos for weekly workshops, and class activities
+                  from ice breakers to a cross-campus treasure hunt.
+                </li>
+              </ul>
+            </div>
+          </article>
         </div>
+      </section>
+      <section id="projects">
+        <h2>Things I’ve built</h2>
+        <div class="projects">
+          <article class="project" id="mtplx">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="#32314c"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 14Q28 -4 51 8T56 52Q34 68 11 55T7 14" stroke="none" fill="#ffc2a6" />
+              <rect x="11" y="14" width="42" height="31" rx="3" />
+              <path d="M25 51h14M32 46v5M17 31h6l5-10 7 16 5-9h7" />
+            </svg>
+            <div>
+              <h3>pi-mtplx</h3>
+              <p>
+                My Pi extension finds local language models, starts a server, and shows me how many tokens
+                per second I’m getting.
+              </p>
+              <a href="https://github.com/KrossKinetic/pi-mtplx">GitHub</a
+              ><a href="https://www.npmjs.com/package/pi-mtplx">npm</a>
+            </div>
+            <div class="stats" data-package="pi-mtplx" data-launch="2026-08-21">
+              <noscript>Enable JavaScript for npm download history.</noscript>
+            </div>
+          </article>
+          <article class="project">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="#32314c"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 14Q28 -4 51 8T56 52Q34 68 11 55T7 14" stroke="none" fill="#b9caef" />
+              <circle cx="28" cy="28" r="15" />
+              <path d="m39 39 12 12M25 23l-5 5 5 5m6-10 5 5-5 5" />
+            </svg>
+            <div>
+              <h3>pi-zg</h3>
+              <p>
+                I gave coding agents a way to search projects by meaning as well as by exact identifiers,
+                without keeping a server running.
+              </p>
+              <a href="https://github.com/KrossKinetic/pi-zg">GitHub</a
+              ><a href="https://www.npmjs.com/package/@krosskinetic/pi-zg">npm</a>
+            </div>
+            <div class="stats" data-package="@krosskinetic/pi-zg" data-launch="2026-09-04">
+              <noscript>Enable JavaScript for npm download history.</noscript>
+            </div>
+          </article>
+          <article class="project">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="#32314c"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 14Q28 -4 51 8T56 52Q34 68 11 55T7 14" stroke="none" fill="#baddca" />
+              <path
+                d="M15 43q7-5 7-16a10 10 0 0 1 20 0q0 10 7 16ZM28 48q4 6 8 0M32 14v3M11 22q1-6 7-9M49 16q5 3 5 9"
+              />
+            </svg>
+            <div>
+              <h3>NotiSentry</h3>
+              <p>
+                I got tired of my phone interrupting me, so I learned Kotlin and built an Android app that
+                filters and summarizes notifications.
+              </p>
+            </div>
+          </article>
+          <article class="project">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="#32314c"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 14Q28 -4 51 8T56 52Q34 68 11 55T7 14" stroke="none" fill="#e5c1e1" />
+              <rect x="10" y="13" width="44" height="38" rx="4" />
+              <path d="M11 22h42M16 18h1m5 0h1M20 30l6 6-6 6m12-1h9" />
+            </svg>
+            <div>
+              <h3>CMDFlow</h3>
+              <p>
+                At HackPrinceton I built a way to search my terminal history by describing what I was trying
+                to do.
+              </p>
+              <a href="https://github.com/KrossKinetic/CMDFlow-HackPrinceton">GitHub</a
+              ><a href="https://devpost.com/software/cmdflow">Devpost</a>
+            </div>
+          </article>
+          <article class="project">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="#32314c"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 14Q28 -4 51 8T56 52Q34 68 11 55T7 14" stroke="none" fill="#fbd384" />
+              <path d="M17 16h32M17 32h32M17 48h32" />
+              <g fill="#fff8e6">
+                <circle cx="26" cy="16" r="5" />
+                <circle cx="41" cy="32" r="5" />
+                <circle cx="31" cy="48" r="5" />
+              </g>
+            </svg>
+            <div>
+              <h3>WeightSpaceBench</h3>
+              <p>
+                For my NLP course, I worked on editing a small language model’s weights directly, then
+                measuring the effect without retraining.
+              </p>
+            </div>
+          </article>
+          <article class="project">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="#32314c"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 14Q28 -4 51 8T56 52Q34 68 11 55T7 14" stroke="none" fill="#ffc2a6" />
+              <path
+                d="M12 17q12-3 20 4 9-7 20-4v30q-10-4-20 3-11-7-20-3ZM32 21v29M19 26l7 2m-7 6 7 2m12-8 7-2m-7 10 7-2"
+              />
+            </svg>
+            <div>
+              <h3>REPLUG with vLLM</h3>
+              <p>
+                I adapted REPLUG to train a retriever for code generation using feedback from a language
+                model running locally.
+              </p>
+              <a href="https://github.com/KrossKinetic/REPLUG_LSR_with_vLLM">GitHub</a>
+            </div>
+          </article>
+          <article class="project">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="#32314c"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 14Q28 -4 51 8T56 52Q34 68 11 55T7 14" stroke="none" fill="#b9caef" />
+              <rect x="18" y="18" width="28" height="28" rx="4" />
+              <path
+                d="M24 12v6m8-6v6m8-6v6M24 46v6m8-6v6m8-6v6M12 24h6m-6 8h6m-6 8h6M46 24h6m-6 8h6m-6 8h6M26 26h12v12H26Z"
+              />
+            </svg>
+            <div>
+              <h3>Systems fuzzer</h3>
+              <p>
+                A C project that taught me about Unix signals, process isolation, and tracking memory leaks
+                in child processes.
+              </p>
+            </div>
+          </article>
+          <article class="project">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 64 64"
+              fill="none"
+              stroke="#32314c"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 14Q28 -4 51 8T56 52Q34 68 11 55T7 14" stroke="none" fill="#baddca" />
+              <path d="M17 11h21l10 10v32H17ZM37 12v10h10M24 27h10M24 33h16M25 42l4 4 10-8" />
+            </svg>
+            <div>
+              <h3>pi-apply-job</h3>
+              <p>
+                A résumé tool I built to keep myself honest. Every claim in a tailored résumé has to point
+                to evidence in my master copy.
+              </p>
+              <a href="https://github.com/KrossKinetic/pi-apply-job">GitHub</a>
+            </div>
+          </article>
+        </div>
+        <details>
+          <summary>Browse 15 more projects</summary>
+          <div class="archive">
+            <a href="https://github.com/KrossKinetic/Red-Black-Tree-in-MIPS-Assembly"
+              >Red-Black Tree in MIPS Assembly</a
+            >
+            <a href="https://github.com/KrossKinetic/C-Based-Linux-Filesystem-Emulator"
+              >C Based Linux Filesystem Emulator</a
+            >
+            <a href="https://github.com/KrossKinetic/Multi-Client-Texas-Hold-em-Poker-Server"
+              >Multi-Client Texas Hold'em Poker Server</a
+            >
+            <a href="https://github.com/KrossKinetic/Skyscrapers-Puzzle-Game">Skyscrapers Puzzle Game</a>
+            <a href="https://github.com/KrossKinetic/AFLENT-Protocol-and-Custom-Encryption"
+              >AFLENT Protocol and Custom Encryption</a
+            >
+            <a href="https://github.com/KrossKinetic/Sobel-Operator-edge-detection"
+              >Sobel Operator Edge Detection</a
+            >
+            <a href="https://github.com/KrossKinetic/TextSimilarityCheck">Text Similarity Check</a>
+            <a href="https://github.com/KrossKinetic/SocialMediaGraph">Social Media Graph</a>
+            <a href="https://github.com/KrossKinetic/Box-blur-image">Box Blur Image Filter</a>
+            <a href="https://github.com/KrossKinetic/Black-white-filter">Black & White Filter</a>
+            <a href="https://github.com/KrossKinetic/PlayfairEncryption">Playfair Encryption</a>
+            <a href="https://github.com/KrossKinetic/CProgramTracer">C Program Tracer</a>
+            <a href="https://github.com/KrossKinetic/HiringSystemSimulator">Hiring System Simulator</a>
+            <a href="https://github.com/KrossKinetic/Credit-card-verifier">Credit Card Verifier</a>
+            <a href="https://github.com/KrossKinetic/FoodPyramid">Food Pyramid Simulator</a>
+          </div>
+        </details>
+      </section>
+      <div class="background">
+        <section id="skills">
+          <h2>Skills</h2>
+          <dl>
+            <dt>Machine learning</dt>
+            <dd>
+              PyTorch, TensorFlow, Transformers, LLM fine-tuning (LoRA and QLoRA), model distillation, RAG,
+              reinforcement learning, CMA-ES, LangChain, Hugging Face
+            </dd>
+            <dt>ML systems &amp; high-performance computing</dt>
+            <dd>
+              vLLM, MLPerf Endpoints, inference benchmarking, Model Context Protocol (MCP), SeaWulf HPC,
+              Slurm, MATLAB
+            </dd>
+            <dt>Languages</dt>
+            <dd>
+              Python, C, C++, C#, Java, SQL, JavaScript, Kotlin (Android Jetpack Compose), OCaml, MATLAB,
+              MIPS assembly, HTML and CSS
+            </dd>
+            <dt>Applications, APIs &amp; protocols</dt>
+            <dd>
+              FastAPI, Flask, Node.js, React, Bootstrap, REST APIs, WebSockets, SSE, SQLAlchemy, Google
+              Cloud, Firebase
+            </dd>
+            <dt>Data &amp; infrastructure</dt>
+            <dd>
+              pandas, NumPy, OpenCV, PostgreSQL, MongoDB, MySQL, SQLite, DuckDB, Apache Parquet, ETL
+              pipelines, AWS (EC2 and S3), Docker, Linux and Unix
+            </dd>
+            <dt>Developer tools &amp; practices</dt>
+            <dd>
+              Git, GitHub, CI/CD, Playwright, RBAC, JWT authentication, audit logging, Atlassian Suite
+            </dd>
+          </dl>
+        </section>
+        <section id="education">
+          <h2>Education</h2>
+          <div class="university">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 58 58"
+              fill="none"
+              stroke="#253447"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.3"
+            >
+              <path fill="#e6b2a6" d="M12 26v14q15 10 32 0V26" />
+              <path fill="#f4c9b8" d="m3 21 25-12 27 12-27 13Z" />
+              <path d="m28 21 23 4v13m0 0-3 6h6Z" />
+            </svg>
+            <div>
+              <h3>Stony Brook University</h3>
+              <p>Stony Brook, New York</p>
+            </div>
+          </div>
+          <p>
+            B.S. in Computer Science Honors<br />August 2023 – May 2027 (expected)<br />GPA
+            <strong>3.9 / 4.0</strong>
+          </p>
+          <dl>
+            <dt>Honors &amp; fellowships</dt>
+            <dd>SUNY SOAR Fellow, URECA Fellow, University Scholars, Dean’s List (2023–2025)</dd>
+            <dt>Awards</dt>
+            <dd>Academic Achievement Award, YouAreWelcomeHere Award, Global Excellence Award</dd>
+            <dt>Selected coursework</dt>
+            <dd>
+              Data Structures, Foundations of Computer Science, Systems Fundamentals I &amp; II, Theory of
+              Computation (Honors), Software Development, Research in Computer Science, Applied Calculus II
+              &amp; III, Applied Linear Algebra, Survey of Probability and Statistics
+            </dd>
+          </dl>
+        </section>
       </div>
-
-    </div>
-
-  </div>
-
-  <!--PROJECTS-->
-  <div id="projects" style="padding-left: 10%; padding-right: 10%; padding-top: 10%;"
-    class="container-fluid container-timeline">
-    <h2><b>Featured Projects</b></h2>
-    <p class="lead text-muted-custom mb-4">Highlighting my most impactful work in AI, systems programming, and
-      full-stack development</p>
-    <hr>
-
-    <section class="npm-downloads" aria-labelledby="npm-downloads-title">
-      <div class="npm-downloads-heading">
+      <section id="about">
         <div>
-          <h3 id="npm-downloads-title">npm downloads</h3>
-          <p class="text-muted-custom mb-0">Cumulative download activity for published Pi packages since launch.</p>
+          <h2>A bit more about me</h2>
+
+          <p>
+            I like taking my camera on hikes, especially in the fall. I love
+            <a href="https://www.instagram.com/krosskinetic/">photographing landscapes and the night sky</a
+            >. Lately I’ve been learning to sketch on my iPad.
+          </p>
+          <p>My other favorite way to spend an evening is playing video games.</p>
         </div>
-        <span class="npm-refresh-label">Updated daily from the npm registry</span>
+        <div class="postcard">
+          <canvas id="stars" aria-label="Illustration of wooded hills under the stars"></canvas>The view
+          from the trail
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="contact">
+        <a href="mailto:anshumaanvsingh@gmail.com">anshumaanvsingh@gmail.com</a
+        ><a href="tel:+19342194495">+1 (934) 219-4495</a
+        ><a href="https://huggingface.co/KrossKinetic">Hugging Face</a
+        ><a href="https://devpost.com/KrossKinetic">Devpost</a
+        ><a href="https://www.instagram.com/krosskinetic/">Instagram</a><a href="#top">Back to top</a>
       </div>
-      <div class="row row-cols-1 row-cols-lg-2 g-4">
-        <div class="col">
-          <article class="card npm-download-card h-100" data-package="pi-mtplx">
-            <div class="card-header">
-              <div class="mac-buttons"><span class="mac-btn"></span><span class="mac-btn"></span><span class="mac-btn"></span></div>
-              <span class="terminal-title">~/npm/pi-mtplx</span>
-            </div>
-            <div class="card-content"><div class="card-body">
-              <div class="npm-card-topline">
-                <div>
-                  <h4 class="npm-package-name">pi-mtplx</h4>
-                  <p class="npm-description">Run local MLX models with Pi, with automatic discovery and live token-speed monitoring.</p>
-                </div>
-                <span class="npm-live-dot">Live</span>
-              </div>
-              <p class="npm-total" data-total aria-live="polite">Loading download data…</p>
-              <p class="npm-total-label">cumulative downloads since Aug 21, 2026</p>
-              <div class="npm-chart" data-chart aria-live="polite" aria-label="Loading pi-mtplx downloads chart"></div>
-              <p class="npm-status text-muted-custom" data-status>Fetching daily download history…</p>
-              <div class="npm-links">
-                <a href="https://www.npmjs.com/package/pi-mtplx" target="_blank" rel="noopener noreferrer">npm <span aria-hidden="true">↗</span></a>
-                <a href="https://github.com/KrossKinetic/pi-mtplx" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-              </div>
-            </div></div>
-          </article>
-        </div>
-        <div class="col">
-          <article class="card npm-download-card h-100" data-package="@krosskinetic/pi-zg">
-            <div class="card-header">
-              <div class="mac-buttons"><span class="mac-btn"></span><span class="mac-btn"></span><span class="mac-btn"></span></div>
-              <span class="terminal-title">~/npm/@krosskinetic/pi-zg</span>
-            </div>
-            <div class="card-content"><div class="card-body">
-              <div class="npm-card-topline">
-                <div>
-                  <h4 class="npm-package-name">@krosskinetic/pi-zg</h4>
-                  <p class="npm-description">Native zvec-grep semantic code search for Pi agents.</p>
-                </div>
-                <span class="npm-live-dot">Live</span>
-              </div>
-              <p class="npm-total" data-total aria-live="polite">Loading download data…</p>
-              <p class="npm-total-label">cumulative downloads since Sep 4, 2026</p>
-              <div class="npm-chart" data-chart aria-live="polite" aria-label="Loading @krosskinetic/pi-zg downloads chart"></div>
-              <p class="npm-status text-muted-custom" data-status>Fetching daily download history…</p>
-              <div class="npm-links">
-                <a href="https://www.npmjs.com/package/@krosskinetic/pi-zg" target="_blank" rel="noopener noreferrer">npm <span aria-hidden="true">↗</span></a>
-                <a href="https://github.com/KrossKinetic/pi-zg" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-              </div>
-            </div></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Projects Grid -->
-    <div class="row row-cols-1 row-cols-md-3 g-4 mb-4 project-grid">
-      <div class="col">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/nlp/weightspacebench</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5><b>WeightSpaceBench</b></h5>
-            <p class="text-muted-custom small">Natural Language Processing Course Project | Fall 2026</p>
-            <p>Owned the weight-editing component, using frontier models to edit a small language model's weights directly, without retraining, to raise its scores on deterministic benchmarks.</p>
-          </div></div></div>
-      </div>
-      <div class="col">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/llm/pi-mtplx</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5><b>pi-mtplx (Local LLM Runtime Integration)</b></h5>
-            <p>Published <span class="mono-metric">pi-mtplx</span>, a Pi extension for local MTPLX inference with <span class="mono-metric" data-package-total="pi-mtplx">loading…</span> downloads
-              since Aug 21, 2026 (about 2,000 per month), that discovers local MTPLX models and derives context-window, vision,
-              reasoning, and token-limit capabilities from each installed artifact's metadata.</p>
-            <p>Engineered a local model-server lifecycle with health checks and ownership-aware cleanup, persistent SSD session cache,
-              thermal fan-mode controls, and live tokens-per-second monitoring in Pi's footer.</p>
-            <a type="button" href="https://github.com/KrossKinetic/pi-mtplx" target="_blank"
-              class="btn btn-primary">GitHub Project</a>
-            <a type="button" href="https://www.npmjs.com/package/pi-mtplx" target="_blank" rel="noopener noreferrer"
-              class="btn btn-primary">npm Package</a>
-          </div></div></div>
-      </div>
-      <div class="col">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/tools/pi-zg</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5><b>pi-zg (Semantic Code Search for Pi)</b></h5>
-            <p>Built a Pi extension that natively integrates <span class="mono-metric">zvec-grep</span> semantic code search,
-              giving agents always-fresh project context without a background server.</p>
-            <p>Added agent-callable semantic and exact-search tools, interactive indexing, and status controls so Pi can find
-              code by meaning or by precise identifiers while respecting project search rules.</p>
-            <a type="button" href="https://github.com/KrossKinetic/pi-zg" target="_blank" rel="noopener noreferrer"
-              class="btn btn-primary">GitHub Project</a>
-            <a type="button" href="https://www.npmjs.com/package/@krosskinetic/pi-zg" target="_blank" rel="noopener noreferrer"
-              class="btn btn-primary">npm Package</a>
-          </div></div></div>
-      </div>
-      <div class="col">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/systems/fuzzer</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5><b>Automated Systems Fuzzer</b></h5>
-            <p>Built an automated fuzzer in C that uses Unix signals and syscalls (fork, waitpid) to stress-test executables with mutated input streams, with full process isolation and automated memory-leak detection.</p>
-            <p class="text-muted-custom small">C and Unix Systems | Spring 2026</p>
-          </div></div></div>
-      </div>
-    </div>
-
-    <!-- Additional Projects Collapsible Section -->
-    <div class="text-center mb-3">
-      <button class="btn btn-outline-custom" type="button" data-bs-toggle="collapse" data-bs-target="#moreProjects"
-        aria-expanded="false" aria-controls="moreProjects">
-        View More Projects (18 additional)
-      </button>
-    </div>
-
-    <div class="collapse" id="moreProjects">
-      <hr class="my-4">
-      <h4 class="mb-4"><b>Additional Projects</b></h4>
-      <div class="row row-cols-1 row-cols-md-3 g-4 project-grid">
-        <div class="col">
-          <div class="card h-100">
-            <div class="card-header">
-              <div class="mac-buttons">
-                <span class="mac-btn"></span>
-                <span class="mac-btn"></span>
-                <span class="mac-btn"></span>
-              </div>
-              <span class="terminal-title">~/projects/tools/pi-apply-job</span>
-            </div>
-            <div class="card-content"><div class="card-body">
-              <h5><b>pi-apply-job (Evidence-Backed Resume Automation)</b></h5>
-              <p>Built a Pi extension that accepts individual or batched public job URLs, extracts job requirements, and creates isolated
-                per-application artifacts — without ever submitting applications.</p>
-              <p>Designed an evidence-linked resume-plan and verification workflow where every selected resume claim cites a stable ID
-                from a master resume, rendered deterministically to a validated one-page LaTeX PDF via Tectonic.</p>
-              <a type="button" href="https://github.com/KrossKinetic/pi-apply-job" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-            <div class="card-header">
-              <div class="mac-buttons">
-                <span class="mac-btn"></span>
-                <span class="mac-btn"></span>
-                <span class="mac-btn"></span>
-              </div>
-              <span class="terminal-title">~/projects/tools/cmdflow</span>
-            </div>
-            <div class="card-content"><div class="card-body">
-              <h5><b>CMDFlow at HackPrinceton</b></h5>
-              <p>Built a local-first, AI-powered command-tracking system (FastAPI, ReactJS, MongoDB) that streams shell
-                activity (<span class="mono-metric">&lt;1s</span> latency), performs PII scrubbing, and semantically indexes commands for natural language
-                search and automatic project-based organization.</p>
-              <a type="button" href="https://github.com/KrossKinetic/CMDFlow-HackPrinceton" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-              <a type="button" href="https://devpost.com/software/cmdflow" target="_blank"
-                class="btn btn-primary">Devpost</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-            <div class="card-header">
-              <div class="mac-buttons">
-                <span class="mac-btn"></span>
-                <span class="mac-btn"></span>
-                <span class="mac-btn"></span>
-              </div>
-              <span class="terminal-title">~/projects/ml/replug-lsr</span>
-            </div>
-            <div class="card-content"><div class="card-body">
-              <h5><b>REPLUG LSR with vLLM</b></h5>
-              <p>Refactored research implementation of REPLUG to enable LM-Supervised Retrieval (LSR) fine-tuning for code
-                generation tasks by architecting a high-performance training pipeline with a local vLLM server.</p>
-              <a type="button" href="https://github.com/KrossKinetic/REPLUG_LSR_with_vLLM" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/low-level/red-black-tree</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Red-Black Tree in MIPS Assembly</b></h5>
-              <p>Implementation of core functions for a Red-Black Tree data structure, written entirely
-                in MIPS assembly language, focusing on low-level memory operations, register conventions,
-                and complex balanced data structures.</p>
-              <a type="button" href="https://github.com/KrossKinetic/Red-Black-Tree-in-MIPS-Assembly" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/systems/fs-emulator</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>C Based Linux Filesystem Emulator</b></h5>
-              <p>In-memory emulation of a Linux-like filesystem written entirely in C, managing
-                core filesystem structures like i-nodes and data blocks, handling memory allocation, and
-                implementing a hierarchical file and directory system from the ground up.</p>
-              <a type="button" href="https://github.com/KrossKinetic/C-Based-Linux-Filesystem-Emulator" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/networking/poker-server</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Multi-Client Texas Hold'em Poker Server</b></h5>
-              <p>Multi-threaded poker server built in Java supporting concurrent client connections, game state
-                management, and real-time gameplay with robust error handling and network communication.</p>
-              <a type="button" href="https://github.com/KrossKinetic/Multi-Client-Texas-Hold-em-Poker-Server"
-                target="_blank" class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/games/skyscrapers</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Skyscrapers Puzzle Game</b></h5>
-              <p>Implementation of the single-player puzzle game "Skyscrapers" in C, including both an interactive
-                version and an automatic solver based on logical heuristics.</p>
-              <a type="button" href="https://github.com/KrossKinetic/Skyscrapers-Puzzle-Game" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/security/aflent-protocol</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>AFLENT Protocol and Custom Encryption</b></h5>
-              <p>Low-level data manipulation in C, implementing a custom network protocol (AFLENT) and a block cipher
-                for data encryption/decryption with byte and bit-level computations.</p>
-              <a type="button" href="https://github.com/KrossKinetic/AFLENT-Protocol-and-Custom-Encryption"
-                target="_blank" class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/vision/sobel-operator</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Sobel Operator Edge Detection</b></h5>
-              <p>Image processing program implementing the Sobel operator algorithm to detect edges of objects in
-                images.</p>
-              <a type="button" href="https://github.com/KrossKinetic/Sobel-Operator-edge-detection" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/nlp/text-similarity</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Text Similarity Check</b></h5>
-              <p>Java program for comparing text files and checking authorship similarity using cosine similarity
-                algorithms.</p>
-              <a type="button" href="https://github.com/KrossKinetic/TextSimilarityCheck" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/algorithms/social-graph</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Social Media Graph</b></h5>
-              <p>Java simulation of a social media network using graph data structures to model followers and
-                followings.</p>
-              <a type="button" href="https://github.com/KrossKinetic/SocialMediaGraph" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/vision/box-blur</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Box Blur Image Filter</b></h5>
-              <p>Image processing program applying box blur algorithm to images, optimized for images under 800x800
-                pixels.</p>
-              <a type="button" href="https://github.com/KrossKinetic/Box-blur-image" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/vision/bw-filter</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Black & White Filter</b></h5>
-              <p>Image filter applying black and white conversion by averaging RGB values of each pixel.</p>
-              <a type="button" href="https://github.com/KrossKinetic/Black-white-filter" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/security/playfair</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Playfair Encryption</b></h5>
-              <p>Java implementation of the Playfair cipher for encrypting and decrypting text.</p>
-              <a type="button" href="https://github.com/KrossKinetic/PlayfairEncryption" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/systems/c-tracer</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>C Program Tracer</b></h5>
-              <p>Java tool for tracking C code blocks and variables initialized/updated within them.</p>
-              <a type="button" href="https://github.com/KrossKinetic/CProgramTracer" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/java/hiring-sim</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Hiring System Simulator</b></h5>
-              <p>Java simulation of a complete hiring system manager for job applicants.</p>
-              <a type="button" href="https://github.com/KrossKinetic/HiringSystemSimulator" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/algorithms/luhn-verifier</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Credit Card Verifier</b></h5>
-              <p>C program that validates credit card numbers using the Luhn algorithm.</p>
-              <a type="button" href="https://github.com/KrossKinetic/Credit-card-verifier" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-        <div class="col">
-          <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/java/food-pyramid</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-              <h5><b>Food Pyramid Simulator</b></h5>
-              <p>Java program simulating a food pyramid/food chain ecosystem.</p>
-              <a type="button" href="https://github.com/KrossKinetic/FoodPyramid" target="_blank"
-                class="btn btn-primary">GitHub Project</a>
-            </div></div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-
-  <!-- Latest Achievements -->
-  <div id="achievements" style="padding-left: 10%; padding-right: 10%; padding-top: 10%;"
-    class="container-fluid container-timeline">
-    <h2><b>Latest Achievements & Recognition</b></h2>
-    <hr>
-        <div class="row row-cols-1 row-cols-md-2 g-4">
-      <div class="col">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/bmo/aml-pipeline</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>AML Case-Investigation Pipeline</strong></h5>
-            <p class="mb-2">Reduced AML case preparation from 3–4 hours to <strong><span class="mono-metric">1–2 minutes</span></strong>,
-              supporting <strong><span class="mono-metric">$2M</span></strong> in projected savings over two years.</p>
-            <p class="text-muted-custom small">Bank of Montreal</p>
-          </div></div></div>
-      </div>
-      <div class="col">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/projects/llm/pi-mtplx</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>pi-mtplx Launch</strong></h5>
-            <p class="mb-2">Published a zero-configuration local LLM runtime for Pi, reaching <strong><span class="mono-metric" data-package-total="pi-mtplx">loading…</span></strong> downloads since Aug 21, 2026.</p>
-            <p class="text-muted-custom small">Personal Project (pi-mtplx)</p>
-          </div></div></div>
-      </div>
-      <div class="col">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/research/neural-controller</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Learned Multi-Agent Controller</strong></h5>
-            <p class="mb-2">Behavior-cloned set Transformer matched a centralized MPC expert within <strong><span class="mono-metric">0.9%</span></strong> with <strong><span class="mono-metric">8×</span></strong> faster inference, reaching the target in 187/200 unseen-map runs.</p>
-            <p class="text-muted-custom small">Reliable Systems Lab</p>
-          </div></div></div>
-      </div>
-      <div class="col">
-        <div class="card h-100">
-          <div class="card-header">
-            <div class="mac-buttons">
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-              <span class="mac-btn"></span>
-            </div>
-            <span class="terminal-title">~/systems/infrastructure</span>
-          </div>
-          <div class="card-content"><div class="card-body">
-            <h5 class="mb-3"><strong>Systems Infrastructure</strong></h5>
-            <p class="mb-2">Accelerated validation latency by <strong><span class="mono-metric">99.9%</span></strong> via a scalable AWS EC2 CI/CD pipeline with asynchronous integrity checks.</p>
-            <p class="text-muted-custom small">Mailgator</p>
-          </div></div></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Contact Section -->
-  <div id="contact" class="container-fluid container-timeline text-center" style="padding: 5% 10%;">
-    <h2><b>Contact</b></h2>
-    <hr>
-    <p class="lead">Feel free to reach out for collaborations or just a friendly chat.</p>
-    <div class="d-flex justify-content-center gap-3 mt-4">
-      <a href="mailto:anshumaanvsingh@gmail.com" class="btn btn-primary">Email Me</a>
-      <a href="tel:+19342194495" class="btn btn-primary">+1 (934)-219-4495</a>
-      <a href="https://www.linkedin.com/in/anshumaanvsingh/" target="_blank" class="btn btn-primary">LinkedIn</a>
-      <a href="https://github.com/KrossKinetic" target="_blank" class="btn btn-primary">GitHub</a>
-    </div>
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"></script>
-</body>
-<footer class="text-center">
-  <p>Made by Anshumaan Singh</p>
-</footer>
-
-<!-- JavaScript Below -->
-<script>
-  function filterSelection(category, element) {
-    const items = document.querySelectorAll('.timeline-item');
-    items.forEach(item => {
-      if (category === 'all' || item.getAttribute('data-category') === category) {
-        item.classList.remove('hide');
-        item.classList.add('show');
-      } else {
-        item.classList.remove('show');
-        item.classList.add('hide');
-      }
-    });
-    
-    // Toggle active state on buttons
-    if (element) {
-      const buttons = document.querySelectorAll('.btn-terminal-filter');
-      buttons.forEach(btn => btn.classList.remove('active'));
-      element.classList.add('active');
-    }
-  }
-
-  document.querySelectorAll('.project-grid .card-body').forEach((cardBody) => {
-    const buttons = [...cardBody.children].filter((element) => element.matches('a.btn'));
-    if (!buttons.length) return;
-
-    const actions = document.createElement('div');
-    actions.className = 'project-actions';
-    buttons[0].before(actions);
-    buttons.forEach((button) => actions.append(button));
-  });
-
-  const packages = ["@krosskinetic/pi-zg", "pi-mtplx"];
-  const packageLaunchDates = {
-    "@krosskinetic/pi-zg": "2026-09-04",
-    "pi-mtplx": "2026-08-21"
-  };
-
-  async function getDownloads(packageName) {
-    const endpoint =
-      "https://api.npmjs.org/downloads/range/last-year/" +
-      encodeURIComponent(packageName);
-
-    const response = await fetch(endpoint);
-    if (!response.ok) throw new Error(`npm registry returned ${response.status}`);
-    return response.json();
-  }
-
-  const downloadNumber = new Intl.NumberFormat('en-US');
-  const downloadDate = new Intl.DateTimeFormat('en-US', {
-    month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC'
-  });
-
-  function formatDate(day) {
-    return downloadDate.format(new Date(`${day}T00:00:00Z`));
-  }
-
-  function updatePackageTotals(packageName, total) {
-    document.querySelectorAll(`[data-package-total="${packageName}"]`).forEach((element) => {
-      element.textContent = downloadNumber.format(total);
-    });
-  }
-
-  function setCardState(card, state, message) {
-    const total = card.querySelector('[data-total]');
-    const chart = card.querySelector('[data-chart]');
-    const status = card.querySelector('[data-status]');
-    total.textContent = state === 'error' ? 'Unavailable' : 'No data';
-    status.textContent = message;
-    chart.setAttribute('aria-label', message);
-    chart.innerHTML = `<div class="npm-chart-${state}">${message}</div>`;
-  }
-
-  function renderDownloadChart(card, downloads) {
-    const chart = card.querySelector('[data-chart]');
-    const width = 560;
-    const height = 160;
-    const padding = { top: 10, right: 4, bottom: 22, left: 4 };
-    const dailyValues = downloads.map(({ downloads: count }) => Number(count) || 0);
-    const values = dailyValues.reduce((cumulative, count) => {
-      cumulative.push((cumulative.at(-1) || 0) + count);
-      return cumulative;
-    }, []);
-    const max = Math.max(...values, 1);
-    const graphWidth = width - padding.left - padding.right;
-    const graphHeight = height - padding.top - padding.bottom;
-    const pointFor = (index) => ({
-      x: padding.left + (index / Math.max(downloads.length - 1, 1)) * graphWidth,
-      y: padding.top + graphHeight - (values[index] / max) * graphHeight
-    });
-    const points = downloads.map((_, index) => pointFor(index));
-    const line = points.map(({ x, y }, index) => `${index ? 'L' : 'M'}${x.toFixed(2)},${y.toFixed(2)}`).join(' ');
-    const area = `${line} L${points[points.length - 1].x.toFixed(2)},${(height - padding.bottom).toFixed(2)} L${points[0].x.toFixed(2)},${(height - padding.bottom).toFixed(2)} Z`;
-    const firstLabel = formatDate(downloads[0].day);
-    const lastLabel = formatDate(downloads[downloads.length - 1].day);
-    const gradientId = `download-gradient-${card.dataset.package.replace(/[^a-z0-9]/gi, '')}`;
-
-    chart.innerHTML = `
-      <div class="npm-tooltip" hidden></div>
-      <svg viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" tabindex="0"
-        aria-label="Cumulative downloads from ${firstLabel} through ${lastLabel}. Hover or focus the chart for daily values.">
-        <defs><linearGradient id="${gradientId}" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#d4921e" stop-opacity="0.42" /><stop offset="100%" stop-color="#d4921e" stop-opacity="0" /></linearGradient></defs>
-        <line x1="${padding.left}" x2="${width - padding.right}" y1="${height - padding.bottom}" y2="${height - padding.bottom}" stroke="#38383a" stroke-width="1" />
-        <path d="${area}" fill="url(#${gradientId})" />
-        <path d="${line}" fill="none" stroke="#d4921e" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" vector-effect="non-scaling-stroke" />
-        <line class="npm-chart-cursor" x1="0" x2="0" y1="${padding.top}" y2="${height - padding.bottom}" stroke="#98989d" stroke-width="1" stroke-dasharray="3 3" hidden />
-        <circle class="npm-chart-point" cx="0" cy="0" r="3.5" fill="#1c1c1e" stroke="#d4921e" stroke-width="2" hidden />
-        <text x="${padding.left}" y="${height - 4}" fill="#98989d" font-family="Fira Code, monospace" font-size="9">${firstLabel}</text>
-        <text x="${width - padding.right}" y="${height - 4}" fill="#98989d" font-family="Fira Code, monospace" font-size="9" text-anchor="end">${lastLabel}</text>
-      </svg>`;
-
-    const svg = chart.querySelector('svg');
-    const tooltip = chart.querySelector('.npm-tooltip');
-    const cursor = svg.querySelector('.npm-chart-cursor');
-    const point = svg.querySelector('.npm-chart-point');
-    const showValue = (clientX) => {
-      const bounds = svg.getBoundingClientRect();
-      const relativeX = Math.min(Math.max(clientX - bounds.left, 0), bounds.width);
-      const index = Math.round((relativeX / bounds.width) * (downloads.length - 1));
-      const selectedPoint = points[index];
-      cursor.setAttribute('x1', selectedPoint.x);
-      cursor.setAttribute('x2', selectedPoint.x);
-      cursor.removeAttribute('hidden');
-      point.setAttribute('cx', selectedPoint.x);
-      point.setAttribute('cy', selectedPoint.y);
-      point.removeAttribute('hidden');
-      tooltip.innerHTML = `<strong>${downloadNumber.format(values[index])} cumulative downloads</strong>${formatDate(downloads[index].day)} · ${downloadNumber.format(dailyValues[index])} that day`;
-      tooltip.style.left = `${(selectedPoint.x / width) * 100}%`;
-      tooltip.style.top = `${(selectedPoint.y / height) * 100}%`;
-      tooltip.hidden = false;
-    };
-    const hideValue = () => {
-      cursor.setAttribute('hidden', '');
-      point.setAttribute('hidden', '');
-      tooltip.hidden = true;
-    };
-
-    svg.addEventListener('pointermove', (event) => showValue(event.clientX));
-    svg.addEventListener('pointerleave', hideValue);
-    svg.addEventListener('focus', () => showValue(svg.getBoundingClientRect().right));
-    svg.addEventListener('blur', hideValue);
-  }
-
-  async function loadDownloads(packageName) {
-    const card = document.querySelector(`[data-package="${packageName}"]`);
-    const launchDate = packageLaunchDates[packageName];
-    try {
-      const data = await getDownloads(packageName);
-      const downloads = Array.isArray(data.downloads)
-        ? data.downloads.filter(({ day }) => typeof day === 'string' && day >= launchDate)
-        : [];
-      if (!downloads.length) {
-        setCardState(card, 'empty', 'No daily download data is available for this period.');
-        return;
-      }
-
-      const total = downloads.reduce((sum, { downloads: count }) => sum + (Number(count) || 0), 0);
-      card.querySelector('[data-total]').textContent = downloadNumber.format(total);
-      card.querySelector('[data-status]').textContent = `${formatDate(launchDate)} through ${formatDate(downloads[downloads.length - 1].day)} · updated daily from the npm registry`;
-      updatePackageTotals(packageName, total);
-      renderDownloadChart(card, downloads);
-    } catch (error) {
-      setCardState(card, 'error', 'Unable to load download data right now. Please try again later.');
-    }
-  }
-
-  packages.forEach(loadDownloads);
-</script>
-
+    </footer>
+    <script src="landscape.js"></script>
+    <script src="portfolio.js"></script>
+  </body>
 </html>
