@@ -1152,9 +1152,9 @@ dl:first-of-type dt:first-child {
     gap: 13px;
   }
 }
-@media (max-width: 370px) {
-  .brand {
-    font-size: 0;
+@media (max-width: 359px) {
+  .brand svg {
+    display: none;
   }
 }
 
