@@ -983,6 +983,10 @@ html.night {
   .filters,
   .filters button,
   .entry,
+  .publication,
+  .publication p a,
+  .related-paper,
+  .paper-links,
   .place,
   .place small,
   .stats,
@@ -1087,7 +1091,7 @@ dl:first-of-type dt:first-child {
 #mtplx {
   scroll-margin-top: 36px;
 }
-@media (max-width: 1080px) {
+@media (max-width: 1200px) {
   .brand {
     font-size: 26px;
   }
@@ -1096,7 +1100,7 @@ dl:first-of-type dt:first-child {
     font-size: 15px;
   }
 }
-@media (max-width: 940px) {
+@media (max-width: 1040px) {
   .brand {
     font-size: 25px;
     gap: 6px;
@@ -1213,5 +1217,52 @@ dl:first-of-type dt:first-child {
   .flock {
     margin-top: 18px;
     max-width: calc(515px - 5.12em);
+  }
+}
+.related-paper,
+.publication p a,
+.paper-links {
+  color: var(--pen);
+  font-weight: 650;
+}
+.related-paper {
+  display: inline-block;
+  margin-top: 14px;
+}
+.publication {
+  scroll-margin-top: 16px;
+  display: grid;
+  grid-template-columns: 20% 1fr;
+  gap: 5%;
+  border-top: 1px solid var(--rule);
+  padding: 26px 0;
+}
+.publication h3 {
+  text-wrap: balance;
+  line-height: 1.18;
+}
+.publication h3 a:not(:hover) {
+  text-decoration: none;
+}
+.publication p + p {
+  margin-top: 10px;
+  max-width: 72ch;
+}
+.paper-links {
+  display: flex;
+  gap: 22px;
+  margin-top: 12px;
+}
+@media (max-width: 760px) {
+  .publication {
+    display: block;
+    font-size: 16px;
+    padding-block: 20px;
+  }
+  .publication .place {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 12px;
   }
 }
