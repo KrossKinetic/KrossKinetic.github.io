@@ -62,25 +62,16 @@ document.querySelector("nav").addEventListener("focusout", (e) => {
   if (!e.currentTarget.contains(e.relatedTarget)) setMenu(false);
 });
 
-const filters = document.querySelector(".filters");
-const roles = document.querySelectorAll(".entry");
-function filterRoles(type) {
-  for (const role of roles) role.hidden = type !== "all" && role.dataset.type !== type;
-  for (const btn of filters.children) btn.setAttribute("aria-pressed", btn.dataset.filter === type);
-}
-filters.addEventListener("click", (e) => {
-  const button = e.target.closest("button");
-  if (!button) return;
-  filterRoles(button.dataset.filter);
-  document.querySelector("#work").scrollIntoView();
-});
+// Reveal older roles for direct links, including the preprint's Humanity Unleashed link.
 function revealRole(hash) {
   const role = document.getElementById(hash.slice(1));
-  if (role?.matches(".entry[hidden]")) {
-    filterRoles("all");
+  const earlier = role?.closest("#earlier");
+  if (earlier && !earlier.open) {
+    earlier.open = true;
     role.scrollIntoView();
   }
 }
+revealRole(location.hash);
 document.querySelectorAll('a[href^="#"]').forEach((link) => (link.onclick = () => revealRole(link.hash)));
 window.addEventListener("hashchange", () => revealRole(location.hash));
 

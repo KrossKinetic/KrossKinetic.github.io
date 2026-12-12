@@ -55,7 +55,7 @@
       }
       document.documentElement.classList.toggle("night", preferredNight(themeSchedule()));
     </script>
-    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="main.css?v=5roles" />
   </head>
   <body id="top">
     <header>
@@ -340,17 +340,8 @@
       <section id="work">
         <span id="experience"></span>
         <h2>Where I’ve worked</h2>
-        <div class="filters" role="group" aria-label="Filter experience by type">
-          <button type="button" data-filter="all" aria-pressed="true">All</button
-          ><button type="button" data-filter="Research" aria-pressed="false">Research</button
-          ><button type="button" data-filter="Internship" aria-pressed="false">SWE internships</button
-          ><button type="button" data-filter="Job" aria-pressed="false">Jobs</button
-          ><button type="button" data-filter="Leadership" aria-pressed="false">
-            Leadership &amp; community service
-          </button>
-        </div>
         <div id="roles">
-          <article class="entry" id="isc" data-type="Research">
+          <article class="entry" id="isc">
             <div class="place">
               ISC Student Cluster Competition<small>Team Member</small><small>November 2026 – Present</small
               ><small>Stony Brook University</small>
@@ -368,7 +359,7 @@
               </ul>
             </div>
           </article>
-          <article class="entry" id="lab" data-type="Research">
+          <article class="entry" id="lab">
             <div class="place">
               Reliable Systems Lab<small>Undergraduate Research Assistant</small
               ><small>January 2026 – Present</small><small>Stony Brook University</small
@@ -399,80 +390,7 @@
               </ul>
             </div>
           </article>
-          <article class="entry" id="lunr" data-type="Research">
-            <div class="place">
-              LUNR Lab<small>Undergraduate Research Assistant</small
-              ><small>February 2025 – March 2026</small><small>Stony Brook University</small
-              ><small>Advisor Niranjan Balasubramanian</small>
-            </div>
-            <div>
-              <h3>Training a model to write better code</h3>
-              <ul>
-                <li>
-                  Fine-tuned CodeLlama-7B with LoRA on a custom dataset of 460K+ samples, improving Coding
-                  RAG accuracy by 5.4% on MBPP and 1.6% on ODEX.
-                </li>
-                <li>
-                  Built a parallelized RAG benchmarking system combining vLLM with commercial model APIs,
-                  cutting benchmark runtimes by 73.5% versus existing baselines.
-                </li>
-                <li>
-                  Integrated an SQLite caching layer into a custom model-distillation pipeline to avoid
-                  redundant inference calls, reducing LLM inference costs by over 85%.
-                </li>
-                <li>
-                  Presented the RAG4Coding poster at the SUNY SOAR Symposium, Stony Brook University (Aug
-                  2025).
-                </li>
-              </ul>
-            </div>
-          </article>
-          <article class="entry" id="humanity" data-type="Research">
-            <div class="place">
-              Humanity Unleashed<small>Volunteer AI Researcher &amp; Data Engineer</small
-              ><small>November 2024 – February 2025</small><small>Remote</small>
-            </div>
-            <div>
-              <h3>Making economic data easier to explore</h3>
-              <ul>
-                <li>
-                  Built pipelines processing 700k rows of economic data, publishing 5 datasets to
-                  HuggingFace with 1,400+ downloads.
-                </li>
-                <li>
-                  Collaborated with 2 other peers to develop a policy generation and summarization pipeline
-                  utilizing LangChain to translate complex economic data into nuanced policy explanations.
-                </li>
-              </ul>
-              <a class="related-paper" href="#ai-policymaking">Our preprint on AI-assisted policymaking</a>
-            </div>
-          </article>
-          <article class="entry" id="igem" data-type="Research">
-            <div class="place">
-              Stony Brook iGEM<small>Software Engineer &amp; Wiki Team Leader</small
-              ><small>February 2024 – October 2024</small><small>Stony Brook University</small>
-            </div>
-            <div>
-              <h3>Making our research searchable</h3>
-              <ul>
-                <li>
-                  Used molecular-dynamics simulations to assess AGO2 and miRNA-326 binding for a
-                  miRNA-detector bacterial system targeting human non-Hodgkin's B-cell lymphoma.
-                </li>
-                <li>
-                  Built a RAG Q&amp;A chatbot over research documents (Transformers, LangChain) with 90%
-                  retrieval accuracy.
-                </li>
-                <li>
-                  Led web development for the 15-member team, involving 8 members and teaching
-                  non-programmers to code; the Flask wiki drew 15+ stakeholders and helped secure $50K+ in
-                  funding.
-                </li>
-                <li>Team was awarded a Gold Medal at the iGEM Paris 2024 Jamboree.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="entry" id="bmo" data-type="Internship">
+          <article class="entry" id="bmo">
             <div class="place">
               Bank of Montreal<small>AI &amp; ML Engineering Intern</small
               ><small>June 2026 – August 2026</small><small>Berkeley Heights, NJ</small>
@@ -502,7 +420,35 @@
               </ul>
             </div>
           </article>
-          <article class="entry" id="mailgator" data-type="Internship">
+          <article class="entry" id="lunr">
+            <div class="place">
+              LUNR Lab<small>Undergraduate Research Assistant</small
+              ><small>February 2025 – March 2026</small><small>Stony Brook University</small
+              ><small>Advisor Niranjan Balasubramanian</small>
+            </div>
+            <div>
+              <h3>Training a model to write better code</h3>
+              <ul>
+                <li>
+                  Fine-tuned CodeLlama-7B with LoRA on a custom dataset of 460K+ samples, improving Coding
+                  RAG accuracy by 5.4% on MBPP and 1.6% on ODEX.
+                </li>
+                <li>
+                  Built a parallelized RAG benchmarking system combining vLLM with commercial model APIs,
+                  cutting benchmark runtimes by 73.5% versus existing baselines.
+                </li>
+                <li>
+                  Integrated an SQLite caching layer into a custom model-distillation pipeline to avoid
+                  redundant inference calls, reducing LLM inference costs by over 85%.
+                </li>
+                <li>
+                  Presented the RAG4Coding poster at the SUNY SOAR Symposium, Stony Brook University (Aug
+                  2025).
+                </li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry" id="mailgator">
             <div class="place">
               Mailgator<small>Software Developer Intern</small><small>September 2025 – January 2026</small
               ><small>Palo Alto, CA · Hybrid</small>
@@ -526,73 +472,131 @@
               </ul>
             </div>
           </article>
-          <article class="entry" id="omniscience" data-type="Internship">
-            <div class="place">
-              Omniscience<small>Full Stack Web Developer Intern</small><small>April 2023 – June 2023</small
-              ><small>Palo Alto, CA · Remote</small>
-            </div>
-            <div>
-              <h3>Building and shipping a life insurance app</h3>
-              <ul>
-                <li>
-                  Created a life insurance flask WebApp with 3000+ lines of code using HTML, CSS,
-                  JavaScript, Jinja, MySQL and Bootstrap Library.
-                </li>
-                <li>
-                  Containerized the application using Docker and deployed it on Amazon Web Services to
-                  ensure a reliable &amp; scalable environment.
-                </li>
-                <li>
-                  Improved accessibility using Bootstrap HTML Framework, prioritizing user experience and
-                  effective communication.
-                </li>
-              </ul>
-            </div>
-          </article>
-          <article class="entry" id="fsa" data-type="Job">
-            <div class="place">
-              Faculty Student Association<small>IT Assistant Intern</small
-              ><small>January 2024 – July 2024</small><small>Stony Brook University</small>
-            </div>
-            <div>
-              <h3>Keeping 400 campus computers running</h3>
-              <ul>
-                <li>
-                  Developed and maintained databases using MySQL and Google Sheets, automated processes by
-                  building Google AppScript algorithms like Binary Sort and Search, improving automation and
-                  work efficiency.
-                </li>
-                <li>
-                  Inventoried, performed maintenance and resolved issues in over 400 systems across the
-                  university campus.
-                </li>
-                <li>
-                  Installed and configured computer hardware &amp; software, including Windows and Linux
-                  operating systems, in 40+ systems.
-                </li>
-              </ul>
-            </div>
-          </article>
-          <article class="entry" id="scholars" data-type="Leadership">
-            <div class="place">
-              University Scholars<small>Teaching Assistant, University Scholars Fellow</small
-              ><small>January 2024 – December 2024</small><small>Stony Brook University</small>
-            </div>
-            <div>
-              <h3>Helping first-year students find their way</h3>
-              <ul>
-                <li>
-                  Selected as one of a small group of Fellows to mentor incoming University Scholars and
-                  serve as a Teaching Assistant for their first-year seminar (SCH 101), after completing the
-                  SCH 275 pre-fellowship course.
-                </li>
-                <li>
-                  Designed presentations, graphics, and videos for weekly workshops, and class activities
-                  from ice breakers to a cross-campus treasure hunt.
-                </li>
-              </ul>
-            </div>
-          </article>
+          <details id="earlier">
+            <summary>
+              <span class="show-roles">Show 5 more roles</span
+              ><span class="hide-roles">Hide 5 earlier roles</span
+              ><small
+                >Humanity Unleashed · Stony Brook iGEM · University Scholars · Faculty Student Association ·
+                Omniscience</small
+              >
+            </summary>
+            <article class="entry" id="humanity">
+              <div class="place">
+                Humanity Unleashed<small>Volunteer AI Researcher &amp; Data Engineer</small
+                ><small>November 2024 – February 2025</small><small>Remote</small>
+              </div>
+              <div>
+                <h3>Making economic data easier to explore</h3>
+                <ul>
+                  <li>
+                    Built pipelines processing 700k rows of economic data, publishing 5 datasets to
+                    HuggingFace with 1,400+ downloads.
+                  </li>
+                  <li>
+                    Collaborated with 2 other peers to develop a policy generation and summarization
+                    pipeline utilizing LangChain to translate complex economic data into nuanced policy
+                    explanations.
+                  </li>
+                </ul>
+                <a class="related-paper" href="#ai-policymaking"
+                  >Our preprint on AI-assisted policymaking</a
+                >
+              </div>
+            </article>
+            <article class="entry" id="igem">
+              <div class="place">
+                Stony Brook iGEM<small>Software Engineer &amp; Wiki Team Leader</small
+                ><small>February 2024 – October 2024</small><small>Stony Brook University</small>
+              </div>
+              <div>
+                <h3>Making our research searchable</h3>
+                <ul>
+                  <li>
+                    Used molecular-dynamics simulations to assess AGO2 and miRNA-326 binding for a
+                    miRNA-detector bacterial system targeting human non-Hodgkin's B-cell lymphoma.
+                  </li>
+                  <li>
+                    Built a RAG Q&amp;A chatbot over research documents (Transformers, LangChain) with 90%
+                    retrieval accuracy.
+                  </li>
+                  <li>
+                    Led web development for the 15-member team, involving 8 members and teaching
+                    non-programmers to code; the Flask wiki drew 15+ stakeholders and helped secure $50K+ in
+                    funding.
+                  </li>
+                  <li>Team was awarded a Gold Medal at the iGEM Paris 2024 Jamboree.</li>
+                </ul>
+              </div>
+            </article>
+            <article class="entry" id="scholars">
+              <div class="place">
+                University Scholars<small>Teaching Assistant, University Scholars Fellow</small
+                ><small>January 2024 – December 2024</small><small>Stony Brook University</small>
+              </div>
+              <div>
+                <h3>Helping first-year students find their way</h3>
+                <ul>
+                  <li>
+                    Selected as one of a small group of Fellows to mentor incoming University Scholars and
+                    serve as a Teaching Assistant for their first-year seminar (SCH 101), after completing
+                    the SCH 275 pre-fellowship course.
+                  </li>
+                  <li>
+                    Designed presentations, graphics, and videos for weekly workshops, and class activities
+                    from ice breakers to a cross-campus treasure hunt.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="entry" id="fsa">
+              <div class="place">
+                Faculty Student Association<small>IT Assistant Intern</small
+                ><small>January 2024 – July 2024</small><small>Stony Brook University</small>
+              </div>
+              <div>
+                <h3>Keeping 400 campus computers running</h3>
+                <ul>
+                  <li>
+                    Developed and maintained databases using MySQL and Google Sheets, automated processes by
+                    building Google AppScript algorithms like Binary Sort and Search, improving automation
+                    and work efficiency.
+                  </li>
+                  <li>
+                    Inventoried, performed maintenance and resolved issues in over 400 systems across the
+                    university campus.
+                  </li>
+                  <li>
+                    Installed and configured computer hardware &amp; software, including Windows and Linux
+                    operating systems, in 40+ systems.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="entry" id="omniscience">
+              <div class="place">
+                Omniscience<small>Full Stack Web Developer Intern</small
+                ><small>April 2023 – June 2023</small><small>Palo Alto, CA · Remote</small>
+              </div>
+              <div>
+                <h3>Building and shipping a life insurance app</h3>
+                <ul>
+                  <li>
+                    Created a life insurance flask WebApp with 3000+ lines of code using HTML, CSS,
+                    JavaScript, Jinja, MySQL and Bootstrap Library.
+                  </li>
+                  <li>
+                    Containerized the application using Docker and deployed it on Amazon Web Services to
+                    ensure a reliable &amp; scalable environment.
+                  </li>
+                  <li>
+                    Improved accessibility using Bootstrap HTML Framework, prioritizing user experience and
+                    effective communication.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </details>
         </div>
       </section>
       <section id="publications">
@@ -953,6 +957,6 @@
       </div>
     </footer>
     <script src="landscape.js"></script>
-    <script src="portfolio.js"></script>
+    <script src="portfolio.js?v=5roles"></script>
   </body>
 </html>
