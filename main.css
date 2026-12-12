@@ -364,6 +364,7 @@ h1 {
   display: block;
   aspect-ratio: 1;
   object-fit: cover;
+  object-position: center 75%;
 }
 figcaption {
   display: flex;
