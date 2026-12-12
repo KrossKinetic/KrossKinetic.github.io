@@ -37,6 +37,13 @@ themeButton.onclick = () => {
 document.addEventListener("visibilitychange", syncClock);
 window.addEventListener("pageshow", syncClock);
 
+const header = document.querySelector("header");
+function updateHeader() {
+  header.classList.toggle("at-top", window.scrollY <= 8);
+}
+updateHeader();
+window.addEventListener("scroll", updateHeader, { passive: true });
+
 const menu = document.getElementById("menu");
 function setMenu(open) {
   menu.setAttribute("aria-expanded", open);
